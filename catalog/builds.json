@@ -1,4 +1,11 @@
 {
+ "ASH-AUDIO-LAB__Ash-Synth-Lab-FM1-ASL": {
+  "repo": "ASH-AUDIO-LAB/Ash-Synth-Lab-FM1-ASL",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
+  "status": "skipped",
+  "recipe": "felucca",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
+ },
  "AlexPavAi__Felucca-m-vave-fm1-firmware-": {
   "repo": "AlexPavAi/Felucca-m-vave-fm1-firmware-",
   "commit": "1e838e17e170b20ff09b9660c9a7171aadfc5dca",
@@ -78,10 +85,10 @@
  },
  "ELI7VH__switchblade": {
   "repo": "ELI7VH/switchblade",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "Erkosan__elias-fm1": {
   "repo": "Erkosan/elias-fm1",
@@ -233,10 +240,10 @@
  },
  "Jucy-Dev__mon-firmware-fm1": {
   "repo": "Jucy-Dev/mon-firmware-fm1",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "JulesMarecaille__mrc-synth": {
   "repo": "JulesMarecaille/mrc-synth",
@@ -267,10 +274,10 @@
  },
  "MPASTEAU__FM-Stud1o-FM-1-Firmware": {
   "repo": "MPASTEAU/FM-Stud1o-FM-1-Firmware",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683",
   "last_good": {
    "commit": "e95c6bf26f9d65ab7030d71a8109da819df7afa7",
    "assets": [
@@ -280,10 +287,17 @@
  },
  "Mandamepurria__fmini-303": {
   "repo": "Mandamepurria/fmini-303",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
+ },
+ "Mandamepurria__hortator-midiout": {
+  "repo": "Mandamepurria/hortator-midiout",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
+  "status": "skipped",
+  "recipe": "felucca",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "MarcoCasanova00__JIANT-tekno-rework": {
   "repo": "MarcoCasanova00/JIANT-tekno-rework",
@@ -424,10 +438,10 @@
  },
  "Quixotic7__spampy-fm1-source": {
   "repo": "Quixotic7/spampy-fm1-source",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "RIKIPIEL__Feluccamicro": {
   "repo": "RIKIPIEL/Feluccamicro",
@@ -549,10 +563,10 @@
  },
  "TingyuHuang__sloop3-fm1-online-manual": {
   "repo": "TingyuHuang/sloop3-fm1-online-manual",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "TomPtherapy__moogi": {
   "repo": "TomPtherapy/moogi",
@@ -756,10 +770,10 @@
  },
  "a-popa-apps__Felucca-CPU-202": {
   "repo": "a-popa-apps/Felucca-CPU-202",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "abcdaniel__Wild": {
   "repo": "abcdaniel/Wild",
@@ -870,10 +884,10 @@
  },
  "bashidrum__phebus": {
   "repo": "bashidrum/phebus",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683",
   "last_good": {
    "commit": "14fc64fe75c2a7d631510c9f35afbfac71dc66db",
    "assets": [
@@ -968,10 +982,10 @@
  },
  "boydotdev__kidboy-firmware": {
   "repo": "boydotdev/kidboy-firmware",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "briwil__Felucca": {
   "repo": "briwil/Felucca",
@@ -1055,10 +1069,10 @@
  },
  "chlfeijao__CFswitchblade": {
   "repo": "chlfeijao/CFswitchblade",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "christiangmoore4__Felucca": {
   "repo": "christiangmoore4/Felucca",
@@ -1354,10 +1368,10 @@
  },
  "ericdahl-dev__fm1-8p": {
   "repo": "ericdahl-dev/fm1-8p",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "make",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "erikdevos__glitchbox": {
   "repo": "erikdevos/glitchbox",
@@ -1381,10 +1395,10 @@
  },
  "etyrnal__fm1-loom-8": {
   "repo": "etyrnal/fm1-loom-8",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "etyrnal__h1_etyrnal": {
   "repo": "etyrnal/h1_etyrnal",
@@ -1568,10 +1582,10 @@
  },
  "guardabrazo__zanfona": {
   "repo": "guardabrazo/zanfona",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683",
   "last_good": {
    "commit": "1558c04fe80d70073362557d82176dba55e841aa",
    "assets": [
@@ -1733,10 +1747,10 @@
  },
  "jaak-stjaaques__Telltale": {
   "repo": "jaak-stjaaques/Telltale",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "jakehandy__h1": {
   "repo": "jakehandy/h1",
@@ -1901,6 +1915,13 @@
   "assets": [
    "jukejutsu__FM2000-10787e1.fwsc"
   ]
+ },
+ "kaseonemusic__breatheFM": {
+  "repo": "kaseonemusic/breatheFM",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
+  "status": "skipped",
+  "recipe": "build-sh",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "kazazaraza__Felucca": {
   "repo": "kazazaraza/Felucca",
@@ -2075,10 +2096,10 @@
  },
  "martindelgadoo-gif__hortatortamarugo": {
   "repo": "martindelgadoo-gif/hortatortamarugo",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "marwanfarha__dubengine": {
   "repo": "marwanfarha/dubengine",
@@ -2534,10 +2555,10 @@
  },
  "sporqist__fm1-wz": {
   "repo": "sporqist/fm1-wz",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "squirmlabs__fm1-airlove": {
   "repo": "squirmlabs/fm1-airlove",
@@ -2551,10 +2572,10 @@
  },
  "starmojo__Terracotta": {
   "repo": "starmojo/Terracotta",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "stevecarden__fmini-1": {
   "repo": "stevecarden/fmini-1",
@@ -2578,17 +2599,17 @@
  },
  "sunskiefer__FM1EXXL": {
   "repo": "sunskiefer/FM1EXXL",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "sunskiefer__FM1EXXLSAMPLE": {
   "repo": "sunskiefer/FM1EXXLSAMPLE",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "swe24-phon__mvave-fm1-giodis": {
   "repo": "swe24-phon/mvave-fm1-giodis",
@@ -2693,10 +2714,10 @@
  },
  "teonocalt-cloud__fm1-DungeonQuest": {
   "repo": "teonocalt-cloud/fm1-DungeonQuest",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "tgorkems__CansuLeLe": {
   "repo": "tgorkems/CansuLeLe",
@@ -2730,10 +2751,10 @@
  },
  "tokyo-synth-it__FM1-Rhodes": {
   "repo": "tokyo-synth-it/FM1-Rhodes",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "track-forge__bgirl-fm1": {
   "repo": "track-forge/bgirl-fm1",
@@ -2744,10 +2765,10 @@
  },
  "tutelws__PO-77": {
   "repo": "tutelws/PO-77",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683",
   "last_good": {
    "commit": "baf76670b623f74604a85deee2f0a5d53fc6acb6",
    "assets": [
@@ -2821,10 +2842,10 @@
  },
  "wjkennedy__katsuo": {
   "repo": "wjkennedy/katsuo",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "wzkxh__fork_dinghy": {
   "repo": "wzkxh/fork_dinghy",
@@ -2838,10 +2859,10 @@
  },
  "xavierboisnon__fm1-midi": {
   "repo": "xavierboisnon/fm1-midi",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683"
  },
  "xcharlyw__Felucca-Rave": {
   "repo": "xcharlyw/Felucca-Rave",
@@ -2892,10 +2913,10 @@
  },
  "zentreq__fm1-op-xy": {
   "repo": "zentreq/fm1-op-xy",
-  "commit": "4dda4141d1ece88fb46e0e253c64c1e3e43f2512",
+  "commit": "a4f44961ef77e6201918c9e847df8d7af992be8c",
   "status": "skipped",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48615887133",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/48861660683",
   "last_good": {
    "commit": "22d96133d512137f8fafed274de0ca10ce31a76a",
    "assets": [
