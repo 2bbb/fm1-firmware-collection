@@ -458,6 +458,11 @@
 	url = https://github.com/ashveenp/quartic.git
 	branch = main
 	shallow = true
+[submodule "firmwares/aTanguay/FM1_CartRack"]
+	path = firmwares/aTanguay/FM1_CartRack
+	url = https://github.com/aTanguay/FM1_CartRack.git
+	branch = main
+	shallow = true
 [submodule "firmwares/atomoutput/loom8-fm1-guide"]
 	path = firmwares/atomoutput/loom8-fm1-guide
 	url = https://github.com/atomoutput/loom8-fm1-guide.git
@@ -618,11 +623,6 @@
 	url = https://github.com/bey-jp/fm1-felucca-pi.git
 	branch = main
 	shallow = true
-[submodule "firmwares/bgrosse84/fm1buddy"]
-	path = firmwares/bgrosse84/fm1buddy
-	url = https://github.com/bgrosse84/fm1buddy.git
-	branch = main
-	shallow = true
 [submodule "firmwares/Bigblue709/sloop-fm1-jk"]
 	path = firmwares/Bigblue709/sloop-fm1-jk
 	url = https://github.com/Bigblue709/sloop-fm1-jk.git
@@ -751,6 +751,11 @@
 [submodule "firmwares/boysclubcabo-prog/tour-sloop-fm1"]
 	path = firmwares/boysclubcabo-prog/tour-sloop-fm1
 	url = https://github.com/boysclubcabo-prog/tour-sloop-fm1.git
+	branch = main
+	shallow = true
+[submodule "firmwares/BreezCom31/polychord-fm1"]
+	path = firmwares/BreezCom31/polychord-fm1
+	url = https://github.com/BreezCom31/polychord-fm1.git
 	branch = main
 	shallow = true
 [submodule "firmwares/BrianGreenbaum/fm-1-playroom"]
@@ -1448,6 +1453,11 @@
 	url = https://github.com/deluded/X0X-HARDER.git
 	branch = x0x-harder
 	shallow = true
+[submodule "firmwares/DenisMtfl/Floop"]
+	path = firmwares/DenisMtfl/Floop
+	url = https://github.com/DenisMtfl/Floop.git
+	branch = main
+	shallow = true
 [submodule "firmwares/derekrnadeau/synsloop"]
 	path = firmwares/derekrnadeau/synsloop
 	url = https://github.com/derekrnadeau/synsloop.git
@@ -2043,11 +2053,6 @@
 	url = https://github.com/fredster90001/skiff-Learners.git
 	branch = main
 	shallow = true
-[submodule "firmwares/frequeaudiolabs/freque"]
-	path = firmwares/frequeaudiolabs/freque
-	url = https://github.com/frequeaudiolabs/freque.git
-	branch = main
-	shallow = true
 [submodule "firmwares/Friendly-Software/friendly-dock"]
 	path = firmwares/Friendly-Software/friendly-dock
 	url = https://github.com/Friendly-Software/friendly-dock.git
@@ -2196,6 +2201,11 @@
 [submodule "firmwares/gianattidaniel3-max/Felucca_Daniel"]
 	path = firmwares/gianattidaniel3-max/Felucca_Daniel
 	url = https://github.com/gianattidaniel3-max/Felucca_Daniel.git
+	branch = main
+	shallow = true
+[submodule "firmwares/glamcoder/fmini-1-pro"]
+	path = firmwares/glamcoder/fmini-1-pro
+	url = https://github.com/glamcoder/fmini-1-pro.git
 	branch = main
 	shallow = true
 [submodule "firmwares/glvno/matryoshka"]
@@ -2886,6 +2896,11 @@
 [submodule "firmwares/Jeremy-MW/freeverb-fm1-dock"]
 	path = firmwares/Jeremy-MW/freeverb-fm1-dock
 	url = https://github.com/Jeremy-MW/freeverb-fm1-dock.git
+	branch = main
+	shallow = true
+[submodule "firmwares/JiannisCamel/camel-groove"]
+	path = firmwares/JiannisCamel/camel-groove
+	url = https://github.com/JiannisCamel/camel-groove.git
 	branch = main
 	shallow = true
 [submodule "firmwares/jimm7/FM1-Companion"]
@@ -3601,6 +3616,11 @@
 [submodule "firmwares/MadMooneyham/Penumbra"]
 	path = firmwares/MadMooneyham/Penumbra
 	url = https://github.com/MadMooneyham/Penumbra.git
+	branch = main
+	shallow = true
+[submodule "firmwares/maestroaamann/FM1"]
+	path = firmwares/maestroaamann/FM1
+	url = https://github.com/maestroaamann/FM1.git
 	branch = main
 	shallow = true
 [submodule "firmwares/majica99/mvave--fm11-genmus"]
@@ -4646,6 +4666,16 @@
 [submodule "firmwares/PonkFM/driftland"]
 	path = firmwares/PonkFM/driftland
 	url = https://github.com/PonkFM/driftland.git
+	branch = main
+	shallow = true
+[submodule "firmwares/PonkFM/lucid-tape"]
+	path = firmwares/PonkFM/lucid-tape
+	url = https://github.com/PonkFM/lucid-tape.git
+	branch = main
+	shallow = true
+[submodule "firmwares/PonkFM/toddler-jams"]
+	path = firmwares/PonkFM/toddler-jams
+	url = https://github.com/PonkFM/toddler-jams.git
 	branch = main
 	shallow = true
 [submodule "firmwares/pour-over/tomba-fm1"]
@@ -6221,7 +6251,7 @@
 [submodule "firmwares/wellingtonsaam/dendelion"]
 	path = firmwares/wellingtonsaam/dendelion
 	url = https://github.com/wellingtonsaam/dendelion.git
-	branch = main
+	branch = dendelion
 	shallow = true
 [submodule "firmwares/wellingtonsaam/firmwave-mflasher-plus"]
 	path = firmwares/wellingtonsaam/firmwave-mflasher-plus
