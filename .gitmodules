@@ -133,6 +133,11 @@
 	url = https://github.com/alandaf-lab/cumbia-fm1.git
 	branch = main
 	shallow = true
+[submodule "firmwares/alb-bis/MemCard"]
+	path = firmwares/alb-bis/MemCard
+	url = https://github.com/alb-bis/MemCard.git
+	branch = main
+	shallow = true
 [submodule "firmwares/alb-bis/Wirfahrn"]
 	path = firmwares/alb-bis/Wirfahrn
 	url = https://github.com/alb-bis/Wirfahrn.git
@@ -1093,6 +1098,11 @@
 	url = https://github.com/Co-oscillator/Loom-FM-1.git
 	branch = main
 	shallow = true
+[submodule "firmwares/Co-oscillator/LoomVibe"]
+	path = firmwares/Co-oscillator/LoomVibe
+	url = https://github.com/Co-oscillator/LoomVibe.git
+	branch = main
+	shallow = true
 [submodule "firmwares/coaxevo3d-72/fm1-loom"]
 	path = firmwares/coaxevo3d-72/fm1-loom
 	url = https://github.com/coaxevo3d-72/fm1-loom.git
@@ -1197,11 +1207,6 @@
 	path = firmwares/czietz/fm1-read-voice
 	url = https://github.com/czietz/fm1-read-voice.git
 	branch = master
-	shallow = true
-[submodule "firmwares/daemon-summoner/fm1-soundplant"]
-	path = firmwares/daemon-summoner/fm1-soundplant
-	url = https://github.com/daemon-summoner/fm1-soundplant.git
-	branch = main
 	shallow = true
 [submodule "firmwares/DaGlitchBoy/fm1-loom-kids"]
 	path = firmwares/DaGlitchBoy/fm1-loom-kids
@@ -1863,14 +1868,14 @@
 	url = https://github.com/etyrnal/fm1-loom-8.git
 	branch = main
 	shallow = true
-[submodule "firmwares/euskali/FM1-TWIRL"]
-	path = firmwares/euskali/FM1-TWIRL
-	url = https://github.com/euskali/FM1-TWIRL.git
-	branch = main
-	shallow = true
 [submodule "firmwares/evanyerburgh/niagara-drift"]
 	path = firmwares/evanyerburgh/niagara-drift
 	url = https://github.com/evanyerburgh/niagara-drift.git
+	branch = main
+	shallow = true
+[submodule "firmwares/eviandalestudios/FM1-TWIRL"]
+	path = firmwares/eviandalestudios/FM1-TWIRL
+	url = https://github.com/eviandalestudios/FM1-TWIRL.git
 	branch = main
 	shallow = true
 [submodule "firmwares/ewlusky/fingerpaint-fm1"]
@@ -1926,6 +1931,11 @@
 [submodule "firmwares/fantasmoslam/fmini-1"]
 	path = firmwares/fantasmoslam/fmini-1
 	url = https://github.com/fantasmoslam/fmini-1.git
+	branch = main
+	shallow = true
+[submodule "firmwares/fantasmoslam/Paleotone"]
+	path = firmwares/fantasmoslam/Paleotone
+	url = https://github.com/fantasmoslam/Paleotone.git
 	branch = main
 	shallow = true
 [submodule "firmwares/FartyPants/fm1-nachtfahrt"]
@@ -2443,6 +2453,11 @@
 	url = https://github.com/hericdk/winampFM.git
 	branch = main
 	shallow = true
+[submodule "firmwares/hexcode-records/Electro-SIx"]
+	path = firmwares/hexcode-records/Electro-SIx
+	url = https://github.com/hexcode-records/Electro-SIx.git
+	branch = main
+	shallow = true
 [submodule "firmwares/HeyMoustache/CS-1"]
 	path = firmwares/HeyMoustache/CS-1
 	url = https://github.com/HeyMoustache/CS-1.git
@@ -2648,6 +2663,11 @@
 	url = https://github.com/jaak-stjaaques/BUOY.git
 	branch = main
 	shallow = true
+[submodule "firmwares/jaak-stjaaques/Cepheid"]
+	path = firmwares/jaak-stjaaques/Cepheid
+	url = https://github.com/jaak-stjaaques/Cepheid.git
+	branch = main
+	shallow = true
 [submodule "firmwares/jaak-stjaaques/Clepsydra"]
 	path = firmwares/jaak-stjaaques/Clepsydra
 	url = https://github.com/jaak-stjaaques/Clepsydra.git
@@ -2728,11 +2748,6 @@
 	url = https://github.com/jaak-stjaaques/Swell.git
 	branch = main
 	shallow = true
-[submodule "firmwares/jaak-stjaaques/Telltale"]
-	path = firmwares/jaak-stjaaques/Telltale
-	url = https://github.com/jaak-stjaaques/Telltale.git
-	branch = main
-	shallow = true
 [submodule "firmwares/jaak-stjaaques/whywhywhy"]
 	path = firmwares/jaak-stjaaques/whywhywhy
 	url = https://github.com/jaak-stjaaques/whywhywhy.git
@@ -2807,6 +2822,11 @@
 	path = firmwares/jasonpersinger/ghoulbox-fm1-dungeon-synth
 	url = https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth.git
 	branch = ghoulbox
+	shallow = true
+[submodule "firmwares/JaviDelgad0/fm1-groovebox"]
+	path = firmwares/JaviDelgad0/fm1-groovebox
+	url = https://github.com/JaviDelgad0/fm1-groovebox.git
+	branch = main
 	shallow = true
 [submodule "firmwares/jaydowl2000/Ravel_FM1"]
 	path = firmwares/jaydowl2000/Ravel_FM1
@@ -3263,11 +3283,6 @@
 	url = https://github.com/kevlar42/fm1-x0x-poly.git
 	branch = main
 	shallow = true
-[submodule "firmwares/keyboy250/fm1-x0x-acultur8"]
-	path = firmwares/keyboy250/fm1-x0x-acultur8
-	url = https://github.com/keyboy250/fm1-x0x-acultur8.git
-	branch = acultur8/main
-	shallow = true
 [submodule "firmwares/keyranova/nova-fm"]
 	path = firmwares/keyranova/nova-fm
 	url = https://github.com/keyranova/nova-fm.git
@@ -3301,6 +3316,11 @@
 [submodule "firmwares/kidbee85-beep/mutable-dreams"]
 	path = firmwares/kidbee85-beep/mutable-dreams
 	url = https://github.com/kidbee85-beep/mutable-dreams.git
+	branch = main
+	shallow = true
+[submodule "firmwares/kiframe/kiframe-fm1"]
+	path = firmwares/kiframe/kiframe-fm1
+	url = https://github.com/kiframe/kiframe-fm1.git
 	branch = main
 	shallow = true
 [submodule "firmwares/killerboof/moonglass-fm1"]
@@ -3496,6 +3516,11 @@
 [submodule "firmwares/larkindom/fm1-switcher"]
 	path = firmwares/larkindom/fm1-switcher
 	url = https://github.com/larkindom/fm1-switcher.git
+	branch = main
+	shallow = true
+[submodule "firmwares/Lazersnake21/hakke"]
+	path = firmwares/Lazersnake21/hakke
+	url = https://github.com/Lazersnake21/hakke.git
 	branch = main
 	shallow = true
 [submodule "firmwares/LCFInd/SHARD"]
@@ -4578,6 +4603,11 @@
 	url = https://github.com/philippemann/MOUTHH.git
 	branch = main
 	shallow = true
+[submodule "firmwares/Phreak-o-Mat/Phreak"]
+	path = firmwares/Phreak-o-Mat/Phreak
+	url = https://github.com/Phreak-o-Mat/Phreak.git
+	branch = main
+	shallow = true
 [submodule "firmwares/pianomansam/fm1-vnl"]
 	path = firmwares/pianomansam/fm1-vnl
 	url = https://github.com/pianomansam/fm1-vnl.git
@@ -5607,6 +5637,11 @@
 	path = firmwares/substatica/Felucca-TTS
 	url = https://github.com/substatica/Felucca-TTS.git
 	branch = tts
+	shallow = true
+[submodule "firmwares/substatica/flutter-fm1"]
+	path = firmwares/substatica/flutter-fm1
+	url = https://github.com/substatica/flutter-fm1.git
+	branch = beta-usb-stick
 	shallow = true
 [submodule "firmwares/substatica/murmur-fm1"]
 	path = firmwares/substatica/murmur-fm1
