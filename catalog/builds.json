@@ -11,22 +11,22 @@
  },
  "4riadnabk__bebux": {
   "repo": "4riadnabk/bebux",
-  "commit": "9f068146cbf11e8a205a92dde8a5e1d6613de3a3",
+  "commit": "21ec44434e8bc4c6af62e14b13ee695ed1bfa147",
   "status": "success",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
-   "4riadnabk__bebux-9f06814.fwsc"
+   "4riadnabk__bebux-21ec444.fwsc"
   ]
  },
  "ASH-AUDIO-LAB__Ash-Synth-Lab-FM1-ASL": {
   "repo": "ASH-AUDIO-LAB/Ash-Synth-Lab-FM1-ASL",
-  "commit": "7ac3d42117c9a368df1fe09c0b7c013797adc0e5",
+  "commit": "33dc68d882cac09588466228fce59ec10103983f",
   "status": "success",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
-   "ASH-AUDIO-LAB__Ash-Synth-Lab-FM1-ASL-7ac3d42.fwsc"
+   "ASH-AUDIO-LAB__Ash-Synth-Lab-FM1-ASL-33dc68d.fwsc"
   ]
  },
  "AlexPavAi__Felucca-m-vave-fm1-firmware-": {
@@ -316,7 +316,7 @@
   "commit": "a221a9ae0b9263027a4e9818e340c28ab08cee47",
   "status": "success",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
    "Jucy-Dev__mon-firmware-fm1-a221a9a.fwsc"
   ]
@@ -407,7 +407,7 @@
   "commit": "c3c31aec99da9eb2edd9c1bbfed41b7bfa7eabf1",
   "status": "success",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
    "MishaMashinaMM__mashina-fm1-fw-c3c31ae.fwsc"
   ]
@@ -584,7 +584,7 @@
   "commit": "0800696229eaa76f51a8344a29a9671c1aced7ae",
   "status": "success",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/45822624981",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
    "Saintpid__Wild-0800696.fwsc"
   ]
@@ -594,21 +594,21 @@
   "commit": "3ef9119408bf8e294449b22ff1fa12b53d61bfd7",
   "status": "failure",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200"
  },
  "Santein__fm1-farter": {
   "repo": "Santein/fm1-farter",
   "commit": "a117e9faa43670866795da26b43f7a1f5cfae0c8",
   "status": "failure",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200"
  },
  "Santein__fm1-robotique": {
   "repo": "Santein/fm1-robotique",
   "commit": "b0a872b2822418e2c1e60edf578391b8b8923ed6",
   "status": "failure",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200"
  },
  "SpMakris__kriechstrom-alt": {
   "repo": "SpMakris/kriechstrom-alt",
@@ -663,7 +663,7 @@
   "commit": "07fc2339d3897479fe938d4e10d2c4d7540fbcf7",
   "status": "failure",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200"
  },
  "TomPtherapy__moogi": {
   "repo": "TomPtherapy/moogi",
@@ -1016,6 +1016,13 @@
   "recipe": "build-sh",
   "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50470525308"
  },
+ "atlas-asittley__fm1-station": {
+  "repo": "atlas-asittley/fm1-station",
+  "commit": "2451e5c1aff6ecf4ea07f4443eb6fb9ef15c1726",
+  "status": "failure",
+  "recipe": "build-sh",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200"
+ },
  "atsushieno__fm1ump": {
   "repo": "atsushieno/fm1ump",
   "commit": "b9271373af26e7affac282d7d2abbf095455012d",
@@ -1220,12 +1227,12 @@
  },
  "brian-cervino__hyperlands": {
   "repo": "brian-cervino/hyperlands",
-  "commit": "6a38810d7a8aecf1128c2ca951d1550a3127d7fb",
+  "commit": "877b0ec88d0cc24c72b91a86fd406e78b4fb307d",
   "status": "success",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
-   "brian-cervino__hyperlands-6a38810.fwsc"
+   "brian-cervino__hyperlands-877b0ec.fwsc"
   ]
  },
  "briwil__Felucca": {
@@ -1736,7 +1743,7 @@
   "commit": "acb06736a61f3fc9a5f3da8c174022831fc1470c",
   "status": "failure",
   "recipe": "make",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200"
  },
  "erikdevos__glitchbox": {
   "repo": "erikdevos/glitchbox",
@@ -1987,7 +1994,7 @@
   "commit": "91d6544310d3f8edeaf6a6d901092abf938ce637",
   "status": "success",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
    "hatboysam__willware-91d6544.fwsc"
   ]
@@ -2283,7 +2290,7 @@
   "commit": "299092f45d3eeeac7a33ca19d38656a390464724",
   "status": "success",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
    "kaseonemusic__breatheFM-299092f.fwsc"
   ]
@@ -3143,7 +3150,7 @@
   "commit": "08668111368019ffb5acb010233267f058e77835",
   "status": "success",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50608190512",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/50783667200",
   "assets": [
    "tutelws__PO-77-0866811.fwsc"
   ]
