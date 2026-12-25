@@ -1338,7 +1338,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 1,
+   "stars": 2,
    "pushed": "2026-12-21T18:57:03Z",
    "branch": "main",
    "head": "e9ce84280fd681245547c3166d09c70851f83d7e",
@@ -2172,7 +2172,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 2,
+   "stars": 3,
    "pushed": "2026-11-14T23:00:15Z",
    "branch": "main",
    "head": "24b6e9978f0318e89a5f5b1f4dce3164eeba10b5",
@@ -2489,9 +2489,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 5,
-   "pushed": "2026-12-23T14:05:48Z",
+   "pushed": "2026-12-24T14:07:51Z",
    "branch": "main",
-   "head": "64ff93c8f2b535cfe9b16648b6f750302d517a07",
+   "head": "ec44c349f5afb9f43592812e682dff9090500ff7",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -2604,34 +2604,43 @@
    "id": "andreashxc__porchlight",
    "repo": "andreashxc/porchlight",
    "url": "https://github.com/andreashxc/porchlight",
-   "description": "Alternative firmware for the M-VAVE FM-1. Play Midwest emo riffs with two guitars trading phrases over bass and drums, switch parts live, and build a song.",
+   "description": "An emo band in your hand. Midwest emo groovebox firmware for the M-VAVE FM-1.",
    "sources": [
-    "hub"
+    "hub",
+    "search"
    ],
    "hub": {
     "id": "porchlight",
     "name": "Porchlight",
-    "version": "0.6.3-lab4",
-    "product": "FM-1_8973000603",
-    "sha256": "b6d3d472dc06fb778084e015058755ded3c96855390100887a68b4102eb030de",
+    "version": "0.6.7",
+    "product": "FM-1_8973000607",
+    "sha256": "34392ddcccceab4d092fdc2bd92330c64deb70307cd4c3780b66bb4a72e2aea0",
     "size": 616895,
-    "pkg": "fw/porchlight-0.6.3-lab4.fwsc",
-    "release": "https://github.com/andreashxc/porchlight/releases/tag/v0.6.3-lab4",
+    "pkg": "fw/porchlight-0.6.7.fwsc",
+    "release": "https://github.com/andreashxc/porchlight/releases/tag/v0.6.7",
     "kind": "groove"
    },
-   "license": "MIT",
+   "license": "GPL-3.0",
    "redistributable": true,
    "fork_of": null,
    "archived": false,
    "stars": 2,
-   "pushed": "2026-12-22T23:38:54Z",
+   "pushed": "2026-12-24T23:47:15Z",
    "branch": "main",
-   "head": "a81f4d57f9d33382554adda36eebad867e232201",
+   "head": "5aa64c18c532b17ef758a5f79a11e5ff93f00704",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v0.6.7",
+     "name": "porchlight-0.6.7-lead2.fwsc",
+     "url": "https://github.com/andreashxc/porchlight/releases/download/v0.6.7/porchlight-0.6.7-lead2.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T23:46:16Z"
+    },
     {
      "tag": "v0.6.3-lab4",
      "name": "porchlight-0.6.3-lab4.fwsc",
@@ -4358,7 +4367,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-17T20:51:10Z",
+   "pushed": "2026-12-25T10:34:13Z",
    "branch": "main",
    "head": "be03f06fbf08b9c077ebc04a6e2c51defad93a61",
    "has_submodules": true,
@@ -4404,14 +4413,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-20T03:00:00Z",
+   "pushed": "2026-12-24T23:50:42Z",
    "branch": "main",
-   "head": "cfce9e8ff2bc8e0a0e8c7ea031b3d0eebf75de8d",
+   "head": "dd8af0e7960c6607b2276c873d7d0466530f11a7",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v0.1.0-alpha.4",
+     "name": "Snowfall.fwsc",
+     "url": "https://github.com/Arkazzae/snowfall/releases/download/v0.1.0-alpha.4/Snowfall.fwsc",
+     "size": 492084,
+     "prerelease": true,
+     "published": "2026-12-24T23:21:20Z"
+    },
     {
      "tag": "v0.1.0-alpha.3",
      "name": "Snowfall.fwsc",
@@ -4427,14 +4444,6 @@
      "size": 483892,
      "prerelease": true,
      "published": "2026-12-16T15:21:58Z"
-    },
-    {
-     "tag": "v0.1.0-alpha.1",
-     "name": "Snowfall.fwsc",
-     "url": "https://github.com/Arkazzae/snowfall/releases/download/v0.1.0-alpha.1/Snowfall.fwsc",
-     "size": 483892,
-     "prerelease": true,
-     "published": "2026-12-12T13:53:59Z"
     }
    ],
    "tree_fwsc": [],
@@ -4960,9 +4969,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-22T14:20:14Z",
+   "pushed": "2026-12-25T08:01:00Z",
    "branch": "main",
-   "head": "8995308482ebac229972fb35aa9d8014557fd043",
+   "head": "d4450652664738fa6e013436344c4b0df19873c9",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -4999,7 +5008,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 4,
+   "stars": 3,
    "pushed": "2026-12-03T23:48:07Z",
    "branch": "main",
    "head": "63c4fbb5e79f2c18a94dc93553cd86c12a28edcf",
@@ -6213,12 +6222,12 @@
    "hub": {
     "id": "elements",
     "name": "ELEMENTS",
-    "version": "1.0.2",
-    "product": "FM-1_972010002",
-    "sha256": "5b16a1cd10369c956bd07c10a956fe4f6ab358300d84c1056767ff2585e835a2",
+    "version": "1.0.3",
+    "product": "FM-1_972010003",
+    "sha256": "ac13f9fdb0c0f1e742400917d9e84148c9f7220ee1f89bc9d555aa709641c6a5",
     "size": 610131,
-    "pkg": "fw/elements-1.0.2.fwsc",
-    "release": "https://github.com/benwager/fm1-elements/releases/tag/v1.0.2",
+    "pkg": "fw/elements-1.0.3.fwsc",
+    "release": "https://github.com/benwager/fm1-elements/releases/tag/v1.0.3",
     "kind": "groove"
    },
    "license": "GPL-3.0",
@@ -6226,14 +6235,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 4,
-   "pushed": "2026-12-23T18:48:45Z",
+   "pushed": "2026-12-24T23:56:00Z",
    "branch": "main",
-   "head": "492123d43056af0dbfcc2fe7fe96dcb9525dfd7f",
+   "head": "46ce2494286aee5fe3ff6078cbefc80fcd2b5735",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.0.3",
+     "name": "elements-1.0.3.fwsc",
+     "url": "https://github.com/benwager/fm1-elements/releases/download/v1.0.3/elements-1.0.3.fwsc",
+     "size": 610131,
+     "prerelease": false,
+     "published": "2026-12-24T23:56:34Z"
+    },
     {
      "tag": "v1.0.2",
      "name": "elements-1.0.2.fwsc",
@@ -6401,9 +6418,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T23:21:34Z",
+   "pushed": "2026-12-25T03:13:51Z",
    "branch": "main",
-   "head": "40421af2550119b180127560c69fee6753077147",
+   "head": "8135942cec661c7fd8d0a9e69c37b8098ebb11b9",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -6453,6 +6470,72 @@
    "status": "ok"
   },
   {
+   "id": "BestChickCorea__fm-101",
+   "repo": "BestChickCorea/fm-101",
+   "url": "https://github.com/BestChickCorea/fm-101",
+   "description": "A barebones FM synth featuring lessons and tooltips for beginners to FM synthesis",
+   "sources": [
+    "hub"
+   ],
+   "hub": {
+    "id": "fm101",
+    "name": "FM 101",
+    "version": "0.8.2-beta",
+    "product": "FM-1_301000802",
+    "sha256": "b8ac0b832c4ddf0d8155ea2848c94e59697dc55e4f87e57702c67d723d76cfe6",
+    "size": 616561,
+    "pkg": "fw/fm101-0.8.2-beta.fwsc",
+    "release": "https://github.com/BestChickCorea/fm-101/releases/tag/v0.8.2-beta",
+    "kind": "synth"
+   },
+   "license": "MPL-2.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T05:42:40Z",
+   "branch": "main",
+   "head": "b5b93f207295819eb8b426cd14a27026e89b8628",
+   "has_submodules": true,
+   "auto_recipe": "build-sh",
+   "recipe": "build-sh",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v0.8.2-beta",
+     "name": "fm-101-0.8.2-beta.fwsc",
+     "url": "https://github.com/BestChickCorea/fm-101/releases/download/v0.8.2-beta/fm-101-0.8.2-beta.fwsc",
+     "size": 616561,
+     "prerelease": true,
+     "published": "2026-12-25T05:38:05Z"
+    },
+    {
+     "tag": "v0.8.1-beta",
+     "name": "fm-101-0.8.1-beta.fwsc",
+     "url": "https://github.com/BestChickCorea/fm-101/releases/download/v0.8.1-beta/fm-101-0.8.1-beta.fwsc",
+     "size": 616561,
+     "prerelease": true,
+     "published": "2026-12-25T03:17:11Z"
+    },
+    {
+     "tag": "v0.8-beta",
+     "name": "fm-101-0.8-beta.fwsc",
+     "url": "https://github.com/BestChickCorea/fm-101/releases/download/v0.8-beta/fm-101-0.8-beta.fwsc",
+     "size": 616561,
+     "prerelease": true,
+     "published": "2026-12-25T01:18:18Z"
+    }
+   ],
+   "tree_fwsc": [
+    "site/fm-101.fwsc"
+   ],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/BestChickCorea/fm-101",
+   "status": "ok"
+  },
+  {
    "id": "BestChickCorea__hivegrind-fm1",
    "repo": "BestChickCorea/hivegrind-fm1",
    "url": "https://github.com/BestChickCorea/hivegrind-fm1",
@@ -6463,27 +6546,35 @@
    "hub": {
     "id": "hivegrindfm1",
     "name": "Hivegrind FM1",
-    "version": "0.27",
-    "product": "FM-1_488002700",
-    "sha256": "c03d2e80b6badf3b0b9e8feba9d6beedc20f7fbaff6169eda76d74cb8b5350c9",
+    "version": "0.27.1",
+    "product": "FM-1_488002701",
+    "sha256": "ada914c38158acf21fa12f102ab94e7b999dfb819093203e2d15b8fd17338295",
     "size": 616561,
-    "pkg": "fw/hivegrindfm1-0.27.fwsc",
-    "release": "https://github.com/BestChickCorea/hivegrind-fm1/releases/tag/v0.27",
+    "pkg": "fw/hivegrindfm1-0.27.1.fwsc",
+    "release": "https://github.com/BestChickCorea/hivegrind-fm1/releases/tag/v0.27.1",
     "kind": "synth"
    },
    "license": "MPL-2.0",
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 0,
-   "pushed": "2026-12-24T02:14:56Z",
+   "stars": 1,
+   "pushed": "2026-12-25T03:05:21Z",
    "branch": "main",
-   "head": "4109407812ac465bc02e1cad5fea7f5e520b80d4",
+   "head": "18423e79174d289178a4bd94de81c4f5449010d4",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v0.27.1",
+     "name": "hivegrind-fm1-0.27.1.fwsc",
+     "url": "https://github.com/BestChickCorea/hivegrind-fm1/releases/download/v0.27.1/hivegrind-fm1-0.27.1.fwsc",
+     "size": 616561,
+     "prerelease": false,
+     "published": "2026-12-25T03:05:22Z"
+    },
     {
      "tag": "v0.27",
      "name": "hivegrind-fm1-0.27.fwsc",
@@ -6503,6 +6594,62 @@
    "status": "ok"
   },
   {
+   "id": "BestChickCorea__pleroma",
+   "repo": "BestChickCorea/pleroma",
+   "url": "https://github.com/BestChickCorea/pleroma",
+   "description": "Concatenative synthesis firmware for the MVAVE FM1",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "MPL-2.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T06:21:27Z",
+   "branch": "main",
+   "head": "8076b1b1d249ad7bed193156076e9b695dc1643a",
+   "has_submodules": true,
+   "auto_recipe": "build-sh",
+   "recipe": "build-sh",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v0.2.1-beta",
+     "name": "pleroma-0.2.1-beta.fwsc",
+     "url": "https://github.com/BestChickCorea/pleroma/releases/download/v0.2.1-beta/pleroma-0.2.1-beta.fwsc",
+     "size": 616561,
+     "prerelease": true,
+     "published": "2026-12-25T03:12:27Z"
+    },
+    {
+     "tag": "v0.2.0-beta",
+     "name": "pleroma-0.2.0-beta.fwsc",
+     "url": "https://github.com/BestChickCorea/pleroma/releases/download/v0.2.0-beta/pleroma-0.2.0-beta.fwsc",
+     "size": 616561,
+     "prerelease": true,
+     "published": "2026-12-24T19:57:42Z"
+    },
+    {
+     "tag": "v0.1.0-beta",
+     "name": "pleroma-0.1.0-beta.fwsc",
+     "url": "https://github.com/BestChickCorea/pleroma/releases/download/v0.1.0-beta/pleroma-0.1.0-beta.fwsc",
+     "size": 616561,
+     "prerelease": true,
+     "published": "2026-12-24T18:15:26Z"
+    }
+   ],
+   "tree_fwsc": [
+    "site/pleroma.fwsc"
+   ],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/BestChickCorea/pleroma",
+   "status": "ok"
+  },
+  {
    "id": "BestChickCorea__subtract-101",
    "repo": "BestChickCorea/subtract-101",
    "url": "https://github.com/BestChickCorea/subtract-101",
@@ -6514,12 +6661,12 @@
    "hub": {
     "id": "subtract101",
     "name": "Subtract 101",
-    "version": "0.1.8-beta",
-    "product": "FM-1_101000108",
-    "sha256": "934c23e2b4f2db6367b14b2905508d5e729d6c5efa4351ea65a23f4429d660ff",
+    "version": "0.1-beta7",
+    "product": "FM-1_101000100",
+    "sha256": "4a09c1e919c9d352f77334ed7513d2a4e2d3ffa1df8693f05eb881f4ea5a0e2b",
     "size": 616895,
-    "pkg": "fw/subtract101-0.1.8-beta.fwsc",
-    "release": "https://github.com/BestChickCorea/subtract-101/releases/tag/v0.1.8-beta",
+    "pkg": "fw/subtract101-0.1-beta7.fwsc",
+    "release": "https://github.com/BestChickCorea/subtract-101/releases/tag/v0.1-beta7",
     "kind": "synth"
    },
    "license": "MPL-2.0",
@@ -6527,37 +6674,37 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-24T03:24:57Z",
+   "pushed": "2026-12-25T02:24:26Z",
    "branch": "main",
-   "head": "a970ff6fc841d5537fcebfeb3f5de1c485e46d4a",
+   "head": "3c4e37ef3be441ac726d8702d127b117181c1989",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v0.1.8-beta",
-     "name": "subtract-101-0.1.8-beta.fwsc",
-     "url": "https://github.com/BestChickCorea/subtract-101/releases/download/v0.1.8-beta/subtract-101-0.1.8-beta.fwsc",
-     "size": 616895,
+     "tag": "v0.1.11-beta",
+     "name": "subtract-101-0.1.11-beta-slowscreen.fwsc",
+     "url": "https://github.com/BestChickCorea/subtract-101/releases/download/v0.1.11-beta/subtract-101-0.1.11-beta-slowscreen.fwsc",
+     "size": 616561,
      "prerelease": true,
-     "published": "2026-12-23T22:58:39Z"
+     "published": "2026-12-24T16:43:21Z"
     },
     {
-     "tag": "v0.1-beta7",
-     "name": "subtract-101-0.1-beta7.fwsc",
-     "url": "https://github.com/BestChickCorea/subtract-101/releases/download/v0.1-beta7/subtract-101-0.1-beta7.fwsc",
-     "size": 616895,
+     "tag": "v0.1.11-beta",
+     "name": "subtract-101-0.1.11-beta.fwsc",
+     "url": "https://github.com/BestChickCorea/subtract-101/releases/download/v0.1.11-beta/subtract-101-0.1.11-beta.fwsc",
+     "size": 616561,
      "prerelease": true,
-     "published": "2026-12-12T06:28:50Z"
+     "published": "2026-12-24T16:43:21Z"
     },
     {
-     "tag": "v0.1-beta6",
-     "name": "subtract-101-0.1-beta6.fwsc",
-     "url": "https://github.com/BestChickCorea/subtract-101/releases/download/v0.1-beta6/subtract-101-0.1-beta6.fwsc",
-     "size": 616895,
+     "tag": "v0.1.10-beta",
+     "name": "subtract-101-0.1.10-beta.fwsc",
+     "url": "https://github.com/BestChickCorea/subtract-101/releases/download/v0.1.10-beta/subtract-101-0.1.10-beta.fwsc",
+     "size": 616561,
      "prerelease": true,
-     "published": "2026-12-12T05:54:28Z"
+     "published": "2026-12-24T15:13:32Z"
     }
    ],
    "tree_fwsc": [],
@@ -7960,9 +8107,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T05:22:19Z",
+   "pushed": "2026-12-25T01:35:41Z",
    "branch": "main",
-   "head": "cc3cb8dbccfd1d3baaadb5900791a9f75368906f",
+   "head": "1980cc7d6f7d3ecd506c2fb76f9629a5b6343d99",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -8011,12 +8158,12 @@
    "hub": {
     "id": "foundation",
     "name": "FM1 Foundation",
-    "version": "1.0.8",
-    "product": "FM-1_8314010008",
-    "sha256": "b03c7ff00c131d6e82c77f4088818228e045c816a582cf706bf23c3098c52bd1",
+    "version": "1.0.9",
+    "product": "FM-1_83141009",
+    "sha256": "f2da68f6517524b293caad9418b05c040fe73cf1965745594fcfc473ac2eeb84",
     "size": 616816,
-    "pkg": "fw/foundation-1.0.8.fwsc",
-    "release": "https://github.com/BridgeTech-Agent-Lab/foundation/releases/tag/foundation-v1.0.8",
+    "pkg": "fw/foundation-1.0.9.fwsc",
+    "release": "https://github.com/BridgeTech-Agent-Lab/foundation/releases/tag/foundation-v1.0.9",
     "kind": "synth"
    },
    "license": "MPL-2.0",
@@ -8024,14 +8171,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T05:22:19Z",
+   "pushed": "2026-12-25T02:36:28Z",
    "branch": "main",
-   "head": "fbacfbf88882e27f17225c557acc288650508d78",
+   "head": "2dff09b871920b9dc68c3e7b8e51fc852385db06",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "foundation-v1.0.9",
+     "name": "foundation-1.0.9.fwsc",
+     "url": "https://github.com/BridgeTech-Agent-Lab/foundation/releases/download/foundation-v1.0.9/foundation-1.0.9.fwsc",
+     "size": 616816,
+     "prerelease": false,
+     "published": "2026-12-24T22:59:22Z"
+    },
     {
      "tag": "foundation-v1.0.8",
      "name": "foundation-1.0.8.fwsc",
@@ -8047,14 +8202,6 @@
      "size": 616816,
      "prerelease": false,
      "published": "2026-12-23T01:02:27Z"
-    },
-    {
-     "tag": "foundation-v1.0.6",
-     "name": "foundation-1.0.6.fwsc",
-     "url": "https://github.com/BridgeTech-Agent-Lab/foundation/releases/download/foundation-v1.0.6/foundation-1.0.6.fwsc",
-     "size": 616816,
-     "prerelease": false,
-     "published": "2026-12-23T00:36:34Z"
     }
    ],
    "tree_fwsc": [],
@@ -8088,9 +8235,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T05:14:35Z",
+   "pushed": "2026-12-25T03:25:28Z",
    "branch": "main",
-   "head": "db846f6a714e270fea2a4fe262caea14cd80277d",
+   "head": "a3e38c44ec9a107455eef4b9315b3a9535756adb",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -8152,9 +8299,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T15:47:02Z",
+   "pushed": "2026-12-25T01:35:41Z",
    "branch": "main",
-   "head": "ec1dde874efeaee06aaea65ba50b44083180f428",
+   "head": "7392ce2e235999618a253ef6a06b50af4b5914d7",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -10146,8 +10293,8 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 66,
-   "pushed": "2026-12-24T07:35:07Z",
+   "stars": 68,
+   "pushed": "2026-12-25T10:33:58Z",
    "branch": "main",
    "head": "6701f09b64f5ae2ec0f1a79f69b8b72af5f19bd5",
    "has_submodules": true,
@@ -10242,7 +10389,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 34,
+   "stars": 37,
    "pushed": "2026-11-29T17:03:09Z",
    "branch": "main",
    "head": "57fac24b5c1c6f1d013f655cdc703e17ca0120f9",
@@ -10372,7 +10519,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 176,
+   "stars": 180,
    "pushed": "2026-12-24T07:46:31Z",
    "branch": "main",
    "head": "98ba14c6bfefccdc3d291b2591b2e3b3378db9bc",
@@ -10556,7 +10703,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 32,
+   "stars": 33,
    "pushed": "2026-11-29T16:43:18Z",
    "branch": "main",
    "head": "ba2a8dd3a2b0eb423b883c6b1487fbc59e1e6ec2",
@@ -12268,6 +12415,37 @@
    "status": "ok"
   },
   {
+   "id": "curist__reson8",
+   "repo": "curist/reson8",
+   "url": "https://github.com/curist/reson8",
+   "description": "A personal fork of LOOM-8, the groovebox firmware for the M-VAVE FM-1, made to run at 320 MHz with its own set of synths",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "MPL-2.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T06:13:03Z",
+   "branch": "main",
+   "head": "2ed6f1068a12c07b171a4e4545f01ded27de379b",
+   "has_submodules": false,
+   "auto_recipe": "build-sh",
+   "recipe": "build-sh",
+   "prepare": null,
+   "upstream_releases": [],
+   "tree_fwsc": [
+    "base/web/m-bootloader/fm1-uboot-2.4.fwsc"
+   ],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/curist/reson8",
+   "status": "ok"
+  },
+  {
    "id": "cursedsound-music__CS_FM1",
    "repo": "cursedsound-music/CS_FM1",
    "url": "https://github.com/cursedsound-music/CS_FM1",
@@ -12383,7 +12561,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T18:10:12Z",
+   "pushed": "2026-12-24T17:44:00Z",
    "branch": "main",
    "head": "02b6f3b80fe7ce1da64eb667bd539b11daeb70b6",
    "has_submodules": false,
@@ -13652,7 +13830,7 @@
    "redistributable": false,
    "fork_of": null,
    "archived": false,
-   "stars": 2,
+   "stars": 3,
    "pushed": "2026-11-06T06:53:21Z",
    "branch": "main",
    "head": "33b3a2912a5ac1daa3c23d1115f618ed5c5928c7",
@@ -14144,7 +14322,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 41,
+   "stars": 42,
    "pushed": "2026-12-14T23:04:05Z",
    "branch": "main",
    "head": "62626d9dcf279014827601eaf54f19a744738cf7",
@@ -14661,9 +14839,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 2,
-   "pushed": "2026-12-24T02:32:06Z",
+   "pushed": "2026-12-25T10:39:52Z",
    "branch": "main",
-   "head": "dff1117ac0410937ce179e0f793b812faa024823",
+   "head": "344c407c51aa6c23f27820d0badc34a6754cf63b",
    "has_submodules": true,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -14725,14 +14903,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 3,
-   "pushed": "2026-12-24T02:24:01Z",
+   "pushed": "2026-12-25T10:16:28Z",
    "branch": "main",
-   "head": "b97c7377915f1974bbb187d7005a9beac464d836",
+   "head": "4d767b5e5516682b0c03e20a8d77e4b2ddd46edb",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.5.2",
+     "name": "makohai-1.5.2.fwsc",
+     "url": "https://github.com/delirioux/makohai/releases/download/v1.5.2/makohai-1.5.2.fwsc",
+     "size": 610115,
+     "prerelease": false,
+     "published": "2026-12-25T10:16:28Z"
+    },
     {
      "tag": "v1.5.1",
      "name": "makohai-1.5.1.fwsc",
@@ -14748,14 +14934,6 @@
      "size": 610115,
      "prerelease": false,
      "published": "2026-12-23T23:41:30Z"
-    },
-    {
-     "tag": "v1.4",
-     "name": "makohai-1.4.fwsc",
-     "url": "https://github.com/delirioux/makohai/releases/download/v1.4/makohai-1.4.fwsc",
-     "size": 610115,
-     "prerelease": false,
-     "published": "2026-11-04T22:22:45Z"
     }
    ],
    "tree_fwsc": [],
@@ -14789,14 +14967,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 3,
-   "pushed": "2026-12-24T02:52:34Z",
+   "pushed": "2026-12-25T10:22:25Z",
    "branch": "main",
-   "head": "bb3171480bee967695a13ab8c74c246853ea21f7",
+   "head": "e74ed47c5b2431ef5091c1cd0f4bd3dde52be92d",
    "has_submodules": true,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.3.1",
+     "name": "manta-1.3.1-ed38ed0.fwsc",
+     "url": "https://github.com/delirioux/manta/releases/download/v1.3.1/manta-1.3.1-ed38ed0.fwsc",
+     "size": 610090,
+     "prerelease": false,
+     "published": "2026-12-25T10:18:27Z"
+    },
     {
      "tag": "v1.3",
      "name": "manta-1.3-bb31714.fwsc",
@@ -14812,14 +14998,6 @@
      "size": 610090,
      "prerelease": false,
      "published": "2026-12-23T23:55:11Z"
-    },
-    {
-     "tag": "v1.2",
-     "name": "manta-1.2-22090de.fwsc",
-     "url": "https://github.com/delirioux/manta/releases/download/v1.2/manta-1.2-22090de.fwsc",
-     "size": 610090,
-     "prerelease": false,
-     "published": "2026-12-23T23:41:16Z"
     }
    ],
    "tree_fwsc": [],
@@ -14854,7 +15032,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T02:04:11Z",
+   "pushed": "2026-12-25T10:23:33Z",
    "branch": "main",
    "head": "a13da9493401aa2e0621f14c4565d556dfd1af58",
    "has_submodules": true,
@@ -14918,14 +15096,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T02:27:41Z",
+   "pushed": "2026-12-25T10:17:16Z",
    "branch": "main",
-   "head": "bc4fc2113d6f06ea605c156ff3cf05019ad06efd",
+   "head": "6e5c249375cc741ad29dad7625205360c3469f28",
    "has_submodules": true,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.1.0",
+     "name": "sardine-1.1.0-6e5c249.fwsc",
+     "url": "https://github.com/delirioux/sardine/releases/download/v1.1.0/sardine-1.1.0-6e5c249.fwsc",
+     "size": 610286,
+     "prerelease": false,
+     "published": "2026-12-25T10:17:16Z"
+    },
     {
      "tag": "v1.0.9",
      "name": "sardine-1.0.9-bc4fc21.fwsc",
@@ -14941,14 +15127,6 @@
      "size": 610286,
      "prerelease": false,
      "published": "2026-12-23T23:55:31Z"
-    },
-    {
-     "tag": "v1.0.7",
-     "name": "sardine-1.0.7-3de0721.fwsc",
-     "url": "https://github.com/delirioux/sardine/releases/download/v1.0.7/sardine-1.0.7-3de0721.fwsc",
-     "size": 610286,
-     "prerelease": false,
-     "published": "2026-12-23T23:41:59Z"
     }
    ],
    "tree_fwsc": [],
@@ -15507,9 +15685,9 @@
    "fork_of": "hugelton/Felucca",
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T00:56:45Z",
+   "pushed": "2026-12-24T13:53:45Z",
    "branch": "main",
-   "head": "86ad0c4a9517f42e5abd3d096368fe576423c0a0",
+   "head": "9538d9423f059335948c625d12b9d8e1558ed3be",
    "has_submodules": true,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -15616,6 +15794,56 @@
    "needs_ci_build": false,
    "buildable": false,
    "path": "firmwares/Disorientator/fm2000",
+   "status": "ok"
+  },
+  {
+   "id": "DisruptiveEye__MuseFM",
+   "repo": "DisruptiveEye/MuseFM",
+   "url": "https://github.com/DisruptiveEye/MuseFM",
+   "description": "Neural Synthesis Project - Connects the Muse 2 headband with the M-Vave FM-1 Synth",
+   "sources": [
+    "hub"
+   ],
+   "hub": {
+    "id": "musefm",
+    "name": "MuseFM",
+    "version": "1.0",
+    "product": "FM-1_1200",
+    "sha256": "041cb9810eac87b023a5ef77cb4b1612971fcd78287b3870cb580f8baf8aa7a7",
+    "size": 616584,
+    "pkg": "fw/musefm-1.0.fwsc",
+    "release": "https://github.com/DisruptiveEye/MuseFM/releases/tag/v1.0",
+    "kind": "other"
+   },
+   "license": "MPL-2.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-24T17:44:34Z",
+   "branch": "main",
+   "head": "6559472c1a204f5855979858a06bc376bf41bfaf",
+   "has_submodules": false,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0",
+     "name": "musefm.fwsc",
+     "url": "https://github.com/DisruptiveEye/MuseFM/releases/download/v1.0/musefm.fwsc",
+     "size": 616584,
+     "prerelease": false,
+     "published": "2026-12-24T15:38:35Z"
+    }
+   ],
+   "tree_fwsc": [
+    "firmware/fm1-base/web/m-bootloader/fm1-uboot-2.4.fwsc"
+   ],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/DisruptiveEye/MuseFM",
    "status": "ok"
   },
   {
@@ -16481,7 +16709,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 4,
-   "pushed": "2026-12-23T13:26:59Z",
+   "pushed": "2026-12-25T09:15:40Z",
    "branch": "main",
    "head": "f0edd80af36b170e66eb11000ad47456df680042",
    "has_submodules": true,
@@ -16537,7 +16765,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-24T10:19:31Z",
+   "pushed": "2026-12-25T08:35:10Z",
    "branch": "main",
    "head": "ad45c57a7ea6be45b10759925a613bf952866eea",
    "has_submodules": false,
@@ -17052,12 +17280,12 @@
    "hub": {
     "id": "sidou",
     "name": "SIDOU",
-    "version": "2.1.2",
+    "version": "2.3.0",
     "product": "FM-1_964",
-    "sha256": "d6fab082c8f8da12338f4d819e49ebfadc966e0d555d32cf954dcba92fcf6570",
+    "sha256": "5cd1e5242bd4b7a99c8aeb5f9d4a1483ffee074161d7d3d2e7530143c5ea05d5",
     "size": 610902,
-    "pkg": "fw/sidou-2.1.2.fwsc",
-    "release": "https://github.com/dsablic/sidou/releases/tag/v2.1.2",
+    "pkg": "fw/sidou-2.3.0.fwsc",
+    "release": "https://github.com/dsablic/sidou/releases/tag/v2.3.0",
     "kind": "tracker"
    },
    "license": "GPL-3.0",
@@ -17065,37 +17293,37 @@
    "fork_of": null,
    "archived": false,
    "stars": 14,
-   "pushed": "2026-12-24T10:23:29Z",
+   "pushed": "2026-12-25T10:35:53Z",
    "branch": "main",
-   "head": "191142995d98eebc6bc88e3c1727e21fa8988152",
+   "head": "7217ee9bac8a64f06fd968c5fa1a0f709c3717ef",
    "has_submodules": true,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v2.1.2",
-     "name": "sidou-2.1.2.fwsc",
-     "url": "https://github.com/dsablic/sidou/releases/download/v2.1.2/sidou-2.1.2.fwsc",
+     "tag": "v2.4.0",
+     "name": "sidou-2.4.0.fwsc",
+     "url": "https://github.com/dsablic/sidou/releases/download/v2.4.0/sidou-2.4.0.fwsc",
      "size": 610902,
      "prerelease": false,
-     "published": "2026-12-23T22:47:49Z"
+     "published": "2026-12-25T10:17:45Z"
     },
     {
-     "tag": "v2.1.1",
-     "name": "sidou-2.1.1.fwsc",
-     "url": "https://github.com/dsablic/sidou/releases/download/v2.1.1/sidou-2.1.1.fwsc",
+     "tag": "v2.3.0",
+     "name": "sidou-2.3.0.fwsc",
+     "url": "https://github.com/dsablic/sidou/releases/download/v2.3.0/sidou-2.3.0.fwsc",
      "size": 610902,
      "prerelease": false,
-     "published": "2026-12-05T10:25:10Z"
+     "published": "2026-12-24T17:44:29Z"
     },
     {
-     "tag": "v2.1.0",
-     "name": "sidou-2.1.0.fwsc",
-     "url": "https://github.com/dsablic/sidou/releases/download/v2.1.0/sidou-2.1.0.fwsc",
+     "tag": "v2.2.0",
+     "name": "sidou-2.2.0.fwsc",
+     "url": "https://github.com/dsablic/sidou/releases/download/v2.2.0/sidou-2.2.0.fwsc",
      "size": 610902,
      "prerelease": false,
-     "published": "2026-12-01T23:45:20Z"
+     "published": "2026-12-24T12:16:14Z"
     }
    ],
    "tree_fwsc": [],
@@ -17324,7 +17552,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 7,
-   "pushed": "2026-12-21T01:24:36Z",
+   "pushed": "2026-12-25T09:06:40Z",
    "branch": "main",
    "head": "9025cbf9229122143b8babc55a5711765144fc8f94d65d8ac43fb22351970c1a",
    "has_submodules": false,
@@ -17368,7 +17596,7 @@
    "id": "du-song__fm1-tinywaves",
    "repo": "du-song/fm1-tinywaves",
    "url": "https://github.com/du-song/fm1-tinywaves",
-   "description": "Tiny Wings demake, as FM-1 firmware",
+   "description": "Tiny Wings demake, FM-1 firmware",
    "sources": [
     "hub",
     "search"
@@ -17430,9 +17658,9 @@
    "status": "ok"
   },
   {
-   "id": "dude163-debug__fm1-g2-modular",
-   "repo": "dude163-debug/fm1-g2-modular",
-   "url": "https://github.com/dude163-debug/fm1-g2-modular",
+   "id": "dude163-debug__fm1-gee2",
+   "repo": "dude163-debug/fm1-gee2",
+   "url": "https://github.com/dude163-debug/fm1-gee2",
    "description": "Nord G2-style modular synth engine for the M‑VAVE FM‑1",
    "sources": [
     "search-fork"
@@ -17443,9 +17671,9 @@
    "fork_of": "WiggisModular/Modular-1",
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T22:34:30Z",
+   "pushed": "2026-12-25T04:41:58Z",
    "branch": "main",
-   "head": "59312df049bb2039d29e48fd76ceab662fa8de69",
+   "head": "628adb1326b861ad490bb3a3cb4066f21cd52999",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -17457,7 +17685,7 @@
    "has_build": true,
    "needs_ci_build": false,
    "buildable": false,
-   "path": "firmwares/dude163-debug/fm1-g2-modular",
+   "path": "firmwares/dude163-debug/fm1-gee2",
    "status": "ok"
   },
   {
@@ -17833,9 +18061,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 35,
-   "pushed": "2026-12-23T20:30:42Z",
+   "pushed": "2026-12-24T14:28:13Z",
    "branch": "main",
-   "head": "446d6d9da6320b3de29dc7c9bd4185238c05f53a",
+   "head": "0298c6fae3a37e068a74d16e4acf905d79f781f7",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -17968,9 +18196,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 7,
-   "pushed": "2026-12-23T16:22:50Z",
+   "pushed": "2026-12-25T05:39:47Z",
    "branch": "main",
-   "head": "068612ebf09b2aac1e0b1a7196fde36d889dcf88",
+   "head": "5c67482d2a6c1986d8e5ac685f1445e962b8cb04",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -18266,7 +18494,7 @@
    "redistributable": false,
    "fork_of": null,
    "archived": false,
-   "stars": 28,
+   "stars": 31,
    "pushed": "2026-11-15T12:02:06Z",
    "branch": "main",
    "head": "f60470cb90ddf7fcdc7240d4c21d86c29675ec67",
@@ -18441,9 +18669,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T10:04:47Z",
+   "pushed": "2026-12-25T10:11:30Z",
    "branch": "main",
-   "head": "e225e708061bdeff65f6c7b8c74d1fab4abf3a1c",
+   "head": "eeea41c8bf05b2e97385b06284071176077d9bfe",
    "has_submodules": true,
    "auto_recipe": "none",
    "recipe": "none",
@@ -19480,12 +19708,12 @@
    "hub": {
     "id": "bubba",
     "name": "Bubba Machine",
-    "version": "0.10.0-beta",
+    "version": "0.12.0-beta",
     "product": "FM-1_003",
-    "sha256": "e1f444059553b7a8e9ea6b916fed0ea3c7d5404a6e913a130f11b9d3d9624e7d",
+    "sha256": "c306d4670ab5019ad2b11408163631eb18023e87ebaf1996d1390780f650da98",
     "size": 699956,
-    "pkg": "fw/bubba-0.10.0-beta.fwsc",
-    "release": "https://github.com/Erbubar23/bubba-machine/releases/tag/v0.10.0-beta",
+    "pkg": "fw/bubba-0.12.0-beta.fwsc",
+    "release": "https://github.com/Erbubar23/bubba-machine/releases/tag/v0.12.0-beta",
     "kind": "groove"
    },
    "license": "GPL-3.0",
@@ -19493,14 +19721,30 @@
    "fork_of": null,
    "archived": false,
    "stars": 10,
-   "pushed": "2026-12-15T00:15:23Z",
+   "pushed": "2026-12-24T22:17:51Z",
    "branch": "main",
-   "head": "cf5ae9cca98f3bea8e9e07e768bfb75a5ea60c4c",
+   "head": "0e2d321fe339c86af91404a5aae9509d1d8e546d",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v0.12.0-beta",
+     "name": "bubba-diag-0.10.0-beta.fwsc",
+     "url": "https://github.com/Erbubar23/bubba-machine/releases/download/v0.12.0-beta/bubba-diag-0.10.0-beta.fwsc",
+     "size": 699956,
+     "prerelease": true,
+     "published": "2026-12-24T21:55:40Z"
+    },
+    {
+     "tag": "v0.12.0-beta",
+     "name": "bubba-machine-0.12.0-beta.fwsc",
+     "url": "https://github.com/Erbubar23/bubba-machine/releases/download/v0.12.0-beta/bubba-machine-0.12.0-beta.fwsc",
+     "size": 699956,
+     "prerelease": true,
+     "published": "2026-12-24T21:55:40Z"
+    },
     {
      "tag": "v0.10.0-beta",
      "name": "bubba-machine-0.10.0-beta.fwsc",
@@ -19508,35 +19752,11 @@
      "size": 699956,
      "prerelease": true,
      "published": "2026-10-25T00:44:28Z"
-    },
-    {
-     "tag": "v0.10.0-beta",
-     "name": "bubba-diag-0.10.0-beta.fwsc",
-     "url": "https://github.com/Erbubar23/bubba-machine/releases/download/v0.10.0-beta/bubba-diag-0.10.0-beta.fwsc",
-     "size": 699956,
-     "prerelease": true,
-     "published": "2026-10-25T00:44:28Z"
-    },
-    {
-     "tag": "v0.9.0-beta",
-     "name": "bubba-machine-0.9.0-beta.fwsc",
-     "url": "https://github.com/Erbubar23/bubba-machine/releases/download/v0.9.0-beta/bubba-machine-0.9.0-beta.fwsc",
-     "size": 699956,
-     "prerelease": true,
-     "published": "2026-10-18T23:48:38Z"
     }
    ],
    "tree_fwsc": [
     "web/fm1/bubba-diag-0.10.0-beta.fwsc",
-    "web/fm1/bubba-diag-0.6.2-beta.fwsc",
-    "web/fm1/bubba-diag-0.7.0-beta.fwsc",
-    "web/fm1/bubba-diag-0.8.0-beta.fwsc",
-    "web/fm1/bubba-diag-0.9.0-beta.fwsc",
-    "web/fm1/bubba-machine-0.10.0-beta.fwsc",
-    "web/fm1/bubba-machine-0.6.1-beta.fwsc",
-    "web/fm1/bubba-machine-0.6.2-beta.fwsc",
-    "web/fm1/bubba-machine-0.6.3-beta.fwsc",
-    "web/fm1/bubba-machine-0.7.0-beta.fwsc"
+    "web/fm1/bubba-machine-0.12.0-beta.fwsc"
    ],
    "has_build": true,
    "needs_ci_build": false,
@@ -19558,9 +19778,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-19T02:00:35Z",
+   "pushed": "2026-12-25T09:25:13Z",
    "branch": "main",
-   "head": "1dbdcee586a0bc8dca3c96a38be33b302710eb9b",
+   "head": "833a11697d3206ddfd54157871acec6990090d35",
    "has_submodules": false,
    "auto_recipe": "make",
    "recipe": "make",
@@ -19962,12 +20182,12 @@
    "hub": {
     "id": "twirl",
     "name": "Twirl",
-    "version": "0.3",
-    "product": "FM-1_9283",
-    "sha256": "79ae8c85698167346186f1abfe924ed497b8f3aec78b30e87915a2330ce88c47",
+    "version": "0.4",
+    "product": "FM-1_9284",
+    "sha256": "ba8da04edb09a77a69ec992be5ee2eb8583c2db47d23248848ebf56bad2c7db3",
     "size": 612276,
-    "pkg": "fw/twirl-0.3.fwsc",
-    "release": "https://github.com/euskali/FM1-TWIRL/releases/tag/v0.3",
+    "pkg": "fw/twirl-0.4.fwsc",
+    "release": "https://github.com/euskali/FM1-TWIRL/releases/tag/v0.4",
     "kind": "tracker"
    },
    "license": "GPL-3.0",
@@ -19975,14 +20195,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T05:07:33Z",
+   "pushed": "2026-12-24T16:11:33Z",
    "branch": "main",
-   "head": "4fb2950f9598d501742d8097df8f6ab1c022a60c",
+   "head": "851926c3a12064caaa5fc10df0aa72dd187b8315",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v0.4",
+     "name": "twirl.fwsc",
+     "url": "https://github.com/eviandalestudios/FM1-TWIRL/releases/download/v0.4/twirl.fwsc",
+     "size": 612276,
+     "prerelease": false,
+     "published": "2026-12-24T16:16:36Z"
+    },
     {
      "tag": "v0.3",
      "name": "twirl.fwsc",
@@ -19998,14 +20226,6 @@
      "size": 612276,
      "prerelease": false,
      "published": "2026-12-15T03:09:28Z"
-    },
-    {
-     "tag": "v0.1",
-     "name": "twirl.fwsc",
-     "url": "https://github.com/eviandalestudios/FM1-TWIRL/releases/download/v0.1/twirl.fwsc",
-     "size": 612276,
-     "prerelease": false,
-     "published": "2026-12-06T22:04:41Z"
     }
    ],
    "tree_fwsc": [],
@@ -20547,7 +20767,7 @@
    "fork_of": "juanjiant-bit/JIANT",
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T09:31:49Z",
+   "pushed": "2026-12-24T11:24:07Z",
    "branch": "main",
    "head": "3b5c4602cf0974cad97cbb34cbdeb42d8a04ecc5",
    "has_submodules": false,
@@ -21570,7 +21790,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 23,
+   "stars": 24,
    "pushed": "2026-11-01T11:49:24Z",
    "branch": "main",
    "head": "f21410d006896d83fbe152ba35c93d2543e1ef60",
@@ -21753,9 +21973,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 22,
-   "pushed": "2026-12-24T06:09:32Z",
+   "pushed": "2026-12-25T09:12:42Z",
    "branch": "loaf",
-   "head": "6ef8e77a44a82237a659a828acd351f779486cd3",
+   "head": "83ff8a773cc1ca4740f1a8d76ef26bb0e45370a3",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
@@ -21817,7 +22037,7 @@
    "redistributable": false,
    "fork_of": null,
    "archived": false,
-   "stars": 0,
+   "stars": 1,
    "pushed": "2026-12-20T10:50:58Z",
    "branch": "main",
    "head": "6e6055920570bb0e5bf9ea38c3d3a190fddc4c4b",
@@ -22234,7 +22454,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 4,
+   "stars": 5,
    "pushed": "2026-12-21T12:35:02Z",
    "branch": "main",
    "head": "8d1bc194c2598d5c03bc3f431afd8aa9223ebf12",
@@ -22421,12 +22641,12 @@
    "hub": {
     "id": "scan8",
     "name": "SCAN-8",
-    "version": "1.1.2",
-    "product": "FM-1_56010102",
-    "sha256": "eb2d540318c80612f31790911e25a6a3096dc7ef02f58beb58859a9c7a3081a7",
-    "size": 616895,
-    "pkg": "fw/scan8-1.1.2.fwsc",
-    "release": "https://github.com/fresh10160-png/wave8/releases/tag/v1.1.2",
+    "version": "1.3.0",
+    "product": "FM-1_56010300",
+    "sha256": "726ea57d32219c12e5d6a4d923bfad1cbbbe4827e6441a51e2b5e4774f7ff35f",
+    "size": 618632,
+    "pkg": "fw/scan8-1.3.0.fwsc",
+    "release": "https://github.com/fresh10160-png/wave8/releases/tag/v1.3.0",
     "kind": "synth"
    },
    "license": "MPL-2.0",
@@ -22434,14 +22654,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T09:04:16Z",
+   "pushed": "2026-12-24T13:49:01Z",
    "branch": "main",
-   "head": "29a41ae1cfab9d4c7c158e0ff084f1a11d534f8d",
+   "head": "a25602243b656df9a461f36563edcad71133fb88",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.3.0",
+     "name": "scan-8-1.3.0.fwsc",
+     "url": "https://github.com/fresh10160-png/wave8/releases/download/v1.3.0/scan-8-1.3.0.fwsc",
+     "size": 618632,
+     "prerelease": false,
+     "published": "2026-12-24T13:49:01Z"
+    },
     {
      "tag": "v1.1.2",
      "name": "scan-8-1.1.2.fwsc",
@@ -22966,6 +23194,38 @@
    "status": "ok"
   },
   {
+   "id": "galeforce8__chipbox8",
+   "repo": "galeforce8/chipbox8",
+   "url": "https://github.com/galeforce8/chipbox8",
+   "description": "Chiptune/ElectroIndustrial drum machine firmware for the M-Vave FM-1",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T07:11:47Z",
+   "branch": "main",
+   "head": "714ddfff8f79e4e65e841cf5a1c0cffae70839b9",
+   "has_submodules": false,
+   "auto_recipe": "felucca",
+   "recipe": "felucca",
+   "prepare": null,
+   "upstream_releases": [],
+   "tree_fwsc": [
+    "docs/Chipbox8-1.0-beta-grit.fwsc",
+    "docs/Chipbox8-1.0-beta.fwsc"
+   ],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/galeforce8/chipbox8",
+   "status": "ok"
+  },
+  {
    "id": "galfaroth__mnm1",
    "repo": "galfaroth/mnm1",
    "url": "https://github.com/galfaroth/mnm1",
@@ -23297,7 +23557,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T12:37:54Z",
+   "pushed": "2026-12-24T12:47:36Z",
    "branch": "main",
    "head": "9efaa3fe87316871da6019f025b618dab9a7a942",
    "has_submodules": false,
@@ -23710,6 +23970,54 @@
    "status": "ok"
   },
   {
+   "id": "gghostdadd__fm1ogene",
+   "repo": "gghostdadd/fm1ogene",
+   "url": "https://github.com/gghostdadd/fm1ogene",
+   "description": "FM1ogene: tape-loop granular firmware for the M-VAVE FM-1 pocket synthesizer",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T05:13:28Z",
+   "branch": "main",
+   "head": "81f930687f842d2f0aa737937732bad541f415e3",
+   "has_submodules": false,
+   "auto_recipe": "felucca",
+   "recipe": "felucca",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v0.2",
+     "name": "firmware-0.2.fwsc",
+     "url": "https://github.com/gghostdadd/fm1ogene/releases/download/v0.2/firmware-0.2.fwsc",
+     "size": 610086,
+     "prerelease": false,
+     "published": "2026-12-25T05:13:25Z"
+    },
+    {
+     "tag": "v0.1",
+     "name": "firmware-0.1.fwsc",
+     "url": "https://github.com/gghostdadd/fm1ogene/releases/download/v0.1/firmware-0.1.fwsc",
+     "size": 610086,
+     "prerelease": false,
+     "published": "2026-12-25T04:29:15Z"
+    }
+   ],
+   "tree_fwsc": [
+    "vendor/m-vave/FM-1_015.fwsc"
+   ],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/gghostdadd/fm1ogene",
+   "status": "ok"
+  },
+  {
    "id": "ghaliela__hue-1",
    "repo": "ghaliela/hue-1",
    "url": "https://github.com/ghaliela/hue-1",
@@ -23733,7 +24041,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-23T17:50:38Z",
+   "pushed": "2026-12-24T18:46:58Z",
    "branch": "main",
    "head": "d0262bfa92bd24fec200a09face5c891c8b4f0b9",
    "has_submodules": true,
@@ -23989,12 +24297,12 @@
    "hub": {
     "id": "matryoshka",
     "name": "Matryoshka",
-    "version": "1.44.0",
-    "product": "FM-1_7014400",
-    "sha256": "2cbcdc5e61a622ffa753e1c1af8f3ed24921317e8a19b1cfc2a72fd705b90b50",
+    "version": "1.45.0",
+    "product": "FM-1_7014500",
+    "sha256": "e843d34cafddebd9e06dfd220a874df155629b78cbb87307cab07c40ea2e3699",
     "size": 610615,
-    "pkg": "fw/matryoshka-1.44.0.fwsc",
-    "release": "https://github.com/glvno/matryoshka/releases/tag/v1.44.0",
+    "pkg": "fw/matryoshka-1.45.0.fwsc",
+    "release": "https://github.com/glvno/matryoshka/releases/tag/v1.45.0",
     "kind": "synth"
    },
    "license": "GPL-3.0",
@@ -24002,14 +24310,30 @@
    "fork_of": null,
    "archived": false,
    "stars": 16,
-   "pushed": "2026-12-23T09:34:41Z",
+   "pushed": "2026-12-24T21:28:30Z",
    "branch": "main",
-   "head": "23d66496025c070964091491f57e9889d6cb3aa6",
+   "head": "432efc759cea394fed9c09b1e76206fa3942d2d2",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.45.0",
+     "name": "matryoshka-legacy-1.45.0.fwsc",
+     "url": "https://github.com/glvno/matryoshka/releases/download/v1.45.0/matryoshka-legacy-1.45.0.fwsc",
+     "size": 610615,
+     "prerelease": false,
+     "published": "2026-12-24T20:22:41Z"
+    },
+    {
+     "tag": "v1.45.0",
+     "name": "matryoshka-1.45.0.fwsc",
+     "url": "https://github.com/glvno/matryoshka/releases/download/v1.45.0/matryoshka-1.45.0.fwsc",
+     "size": 610615,
+     "prerelease": false,
+     "published": "2026-12-24T20:22:41Z"
+    },
     {
      "tag": "v1.44.0",
      "name": "matryoshka-1.44.0.fwsc",
@@ -24017,26 +24341,11 @@
      "size": 610615,
      "prerelease": false,
      "published": "2026-12-15T22:36:31Z"
-    },
-    {
-     "tag": "v1.43.2",
-     "name": "matryoshka-1.43.2.fwsc",
-     "url": "https://github.com/glvno/matryoshka/releases/download/v1.43.2/matryoshka-1.43.2.fwsc",
-     "size": 610615,
-     "prerelease": false,
-     "published": "2026-12-14T17:13:48Z"
-    },
-    {
-     "tag": "v1.43.1",
-     "name": "matryoshka-1.43.1.fwsc",
-     "url": "https://github.com/glvno/matryoshka/releases/download/v1.43.1/matryoshka-1.43.1.fwsc",
-     "size": 610615,
-     "prerelease": false,
-     "published": "2026-12-14T08:51:15Z"
     }
    ],
    "tree_fwsc": [
     "web/public/firmware/FM-1_015.fwsc",
+    "web/public/firmware/matryoshka-legacy.fwsc",
     "web/public/firmware/matryoshka.fwsc"
    ],
    "has_build": true,
@@ -24467,9 +24776,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T01:45:45Z",
+   "pushed": "2026-12-24T15:53:33Z",
    "branch": "main",
-   "head": "99bcd6e1b7e7f6204d45322542c980e188a17bf2",
+   "head": "a166e4b1b87c082262afad6697eff703262f3215",
    "has_submodules": true,
    "auto_recipe": "none",
    "recipe": "none",
@@ -24929,6 +25238,261 @@
    "status": "ok"
   },
   {
+   "id": "guilhermeprimata__moonambient",
+   "repo": "guilhermeprimata/moonambient",
+   "url": "https://github.com/guilhermeprimata/moonambient",
+   "description": "Generative Ambient & Drone groovebox firmware for M-VAVE FM-1 (FM-1_706)",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T09:06:50Z",
+   "branch": "main",
+   "head": "59d46caddebcee4cbc56ffe5cd72ca84d06f5269",
+   "has_submodules": true,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0.0",
+     "name": "moonambient.fwsc",
+     "url": "https://github.com/guilhermeprimata/moonambient/releases/download/v1.0.0/moonambient.fwsc",
+     "size": 616954,
+     "prerelease": false,
+     "published": "2026-12-25T09:06:51Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/guilhermeprimata/moonambient",
+   "status": "ok"
+  },
+  {
+   "id": "guilhermeprimata__moonchip",
+   "repo": "guilhermeprimata/moonchip",
+   "url": "https://github.com/guilhermeprimata/moonchip",
+   "description": "8-Bit & 16-Bit Chiptune groovebox firmware for M-VAVE FM-1 (FM-1_708)",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T09:07:03Z",
+   "branch": "main",
+   "head": "90dc0cef19d1376753d2ffcb771f86017dec8f1a",
+   "has_submodules": true,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0.0",
+     "name": "moonchip.fwsc",
+     "url": "https://github.com/guilhermeprimata/moonchip/releases/download/v1.0.0/moonchip.fwsc",
+     "size": 616954,
+     "prerelease": false,
+     "published": "2026-12-25T09:07:03Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/guilhermeprimata/moonchip",
+   "status": "ok"
+  },
+  {
+   "id": "guilhermeprimata__moondnb",
+   "repo": "guilhermeprimata/moondnb",
+   "url": "https://github.com/guilhermeprimata/moondnb",
+   "description": "174 BPM Drum & Bass, Jungle & Neurofunk groovebox firmware for M-VAVE FM-1 (FM-1_709)",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T09:07:09Z",
+   "branch": "main",
+   "head": "9926401c8f9d8c2fb11bfd5d40900c77a2ff1993",
+   "has_submodules": true,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0.0",
+     "name": "moondnb.fwsc",
+     "url": "https://github.com/guilhermeprimata/moondnb/releases/download/v1.0.0/moondnb.fwsc",
+     "size": 616954,
+     "prerelease": false,
+     "published": "2026-12-25T09:07:10Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/guilhermeprimata/moondnb",
+   "status": "ok"
+  },
+  {
+   "id": "guilhermeprimata__moondub",
+   "repo": "guilhermeprimata/moondub",
+   "url": "https://github.com/guilhermeprimata/moondub",
+   "description": "Ragga Dub & Kingston Sound System groovebox firmware for M-VAVE FM-1 (FM-1_707)",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T09:06:57Z",
+   "branch": "main",
+   "head": "da85c087e0f161dee726f8f82e196a2be2f60e98",
+   "has_submodules": true,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0.0",
+     "name": "moondub.fwsc",
+     "url": "https://github.com/guilhermeprimata/moondub/releases/download/v1.0.0/moondub.fwsc",
+     "size": 616954,
+     "prerelease": false,
+     "published": "2026-12-25T09:06:57Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/guilhermeprimata/moondub",
+   "status": "ok"
+  },
+  {
+   "id": "guilhermeprimata__moonsuite",
+   "repo": "guilhermeprimata/moonsuite",
+   "url": "https://github.com/guilhermeprimata/moonsuite",
+   "description": "MOONSUITE (FM-1_705) — Unified 4-in-1 firmware for M-VAVE FM-1: MoonAcid, MoonLoFi, MoonDrum & MoonHop with animated 2x2 mascot launcher, hot-swap & isolated Flash partitions.",
+   "sources": [
+    "hub",
+    "search"
+   ],
+   "hub": {
+    "id": "moonsuite",
+    "name": "MOONSUITE",
+    "version": "1.2.0",
+    "product": "FM-1_705",
+    "sha256": "7b1e196f0776698549aac80b6d9fe083e0362c6e4feacc51dedbb01d327d5ee4",
+    "size": 616954,
+    "pkg": "fw/moonsuite-1.2.0.fwsc",
+    "release": "https://github.com/guilhermeprimata/moonsuite/releases/tag/v1.2.0",
+    "kind": "synth"
+   },
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T09:07:59Z",
+   "branch": "main",
+   "head": "2831c59a3b001a4cc5538818f96364b0d21f0328",
+   "has_submodules": true,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v2.3.0",
+     "name": "moonsuite.fwsc",
+     "url": "https://github.com/guilhermeprimata/moonsuite/releases/download/v2.3.0/moonsuite.fwsc",
+     "size": 616954,
+     "prerelease": false,
+     "published": "2026-12-25T09:06:45Z"
+    },
+    {
+     "tag": "v1.2.0",
+     "name": "moonsuite.fwsc",
+     "url": "https://github.com/guilhermeprimata/moonsuite/releases/download/v1.2.0/moonsuite.fwsc",
+     "size": 616954,
+     "prerelease": false,
+     "published": "2026-12-25T08:21:16Z"
+    },
+    {
+     "tag": "v1.1.0",
+     "name": "moonsuite.fwsc",
+     "url": "https://github.com/guilhermeprimata/moonsuite/releases/download/v1.1.0/moonsuite.fwsc",
+     "size": 616954,
+     "prerelease": false,
+     "published": "2026-12-24T21:13:15Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/guilhermeprimata/moonsuite",
+   "status": "ok"
+  },
+  {
+   "id": "guilhermeprimata__moonsuite2",
+   "repo": "guilhermeprimata/moonsuite2",
+   "url": "https://github.com/guilhermeprimata/moonsuite2",
+   "description": "MOONSUITE VOL. 2 (4-in-1) firmware for M-VAVE FM-1 (FM-1_710): Ambient, Dub, Chip, DnB",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T09:07:16Z",
+   "branch": "main",
+   "head": "0b36fc1c6d776ec95e462da936121db49a246869",
+   "has_submodules": false,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0.0",
+     "name": "moonsuite2.fwsc",
+     "url": "https://github.com/guilhermeprimata/moonsuite2/releases/download/v1.0.0/moonsuite2.fwsc",
+     "size": 616954,
+     "prerelease": false,
+     "published": "2026-12-25T09:07:17Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/guilhermeprimata/moonsuite2",
+   "status": "ok"
+  },
+  {
    "id": "Guillel51__Quantum-GammaWave",
    "repo": "Guillel51/Quantum-GammaWave",
    "url": "https://github.com/Guillel51/Quantum-GammaWave",
@@ -24939,12 +25503,12 @@
    "hub": {
     "id": "quantumgammawave",
     "name": "Quantum GammaWave",
-    "version": "3.5.52",
+    "version": "3.5.69",
     "product": "FM-1_965",
-    "sha256": "dcca322cdcd5d4561cade2e62b8446822b9bd1ed5be02577e6a0e744cfbee80f",
-    "size": 610571,
-    "pkg": "fw/quantumgammawave-3.5.52.fwsc",
-    "release": "https://github.com/Guillel51/Quantum-GammaWave/releases/tag/v3.5.52",
+    "sha256": "b2a7a4964b01901fc704f5c99a8c17c4d3d2dab0c367d42c468893b2572df8fb",
+    "size": 610572,
+    "pkg": "fw/quantumgammawave-3.5.69.fwsc",
+    "release": "https://github.com/Guillel51/Quantum-GammaWave/releases/tag/v3.5.69",
     "kind": "groove"
    },
    "license": "GPL-3.0",
@@ -24952,37 +25516,37 @@
    "fork_of": null,
    "archived": false,
    "stars": 10,
-   "pushed": "2026-12-24T09:55:03Z",
+   "pushed": "2026-12-25T10:21:31Z",
    "branch": "main",
-   "head": "393a2400d23521b4862cef56466e85160675eac1",
+   "head": "89c0e850f5681f8a1d0b1a632920dc6eeee1e9f7",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v3.5.52",
-     "name": "felucca-v3.5.52.fwsc",
-     "url": "https://github.com/Guillel51/Quantum-GammaWave/releases/download/v3.5.52/felucca-v3.5.52.fwsc",
+     "tag": "v3.5.69",
+     "name": "felucca-v3.5.69.fwsc",
+     "url": "https://github.com/Guillel51/Quantum-GammaWave/releases/download/v3.5.69/felucca-v3.5.69.fwsc",
+     "size": 610572,
+     "prerelease": false,
+     "published": "2026-12-25T08:17:06Z"
+    },
+    {
+     "tag": "v3.5.68",
+     "name": "felucca-v3.5.68.fwsc",
+     "url": "https://github.com/Guillel51/Quantum-GammaWave/releases/download/v3.5.68/felucca-v3.5.68.fwsc",
+     "size": 610572,
+     "prerelease": false,
+     "published": "2026-12-25T06:55:02Z"
+    },
+    {
+     "tag": "v3.5.53",
+     "name": "felucca-v3.5.53.fwsc",
+     "url": "https://github.com/Guillel51/Quantum-GammaWave/releases/download/v3.5.53/felucca-v3.5.53.fwsc",
      "size": 610571,
      "prerelease": false,
-     "published": "2026-12-23T20:29:26Z"
-    },
-    {
-     "tag": "v3.5.36",
-     "name": "felucca-v3.5.36.fwsc",
-     "url": "https://github.com/Guillel51/Quantum-GammaWave/releases/download/v3.5.36/felucca-v3.5.36.fwsc",
-     "size": 610551,
-     "prerelease": false,
-     "published": "2026-12-23T00:12:46Z"
-    },
-    {
-     "tag": "v3.5.35",
-     "name": "felucca-v3.5.35.fwsc",
-     "url": "https://github.com/Guillel51/Quantum-GammaWave/releases/download/v3.5.35/felucca-v3.5.35.fwsc",
-     "size": 610551,
-     "prerelease": false,
-     "published": "2026-12-22T23:14:02Z"
+     "published": "2026-12-24T16:17:25Z"
     }
    ],
    "tree_fwsc": [
@@ -25082,7 +25646,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-24T05:47:08Z",
+   "pushed": "2026-12-24T16:14:53Z",
    "branch": "main",
    "head": "9e8dc250af9dada52d83dac42406be7c2cd921d1",
    "has_submodules": true,
@@ -25151,9 +25715,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 8,
-   "pushed": "2026-12-18T00:11:02Z",
+   "pushed": "2026-12-25T02:12:29Z",
    "branch": "main",
-   "head": "576abd7b4859c51bcb436bdc91387d6a12a566c5",
+   "head": "2044953538a48183d48b0414ac0a345d8c28eb10",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -25527,14 +26091,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-22T04:40:43Z",
+   "pushed": "2026-12-25T09:40:00Z",
    "branch": "main",
-   "head": "98300573f91b836db6daadb2d63cbea219fb9cc1",
+   "head": "705a96600fcf244ce081fec37b2f3f9d08317b59",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.1",
+     "name": "nullchannel-1.1.fwsc",
+     "url": "https://github.com/hacha/nullchannel/releases/download/v1.1/nullchannel-1.1.fwsc",
+     "size": 616003,
+     "prerelease": false,
+     "published": "2026-12-25T09:38:26Z"
+    },
     {
      "tag": "v1.0",
      "name": "nullchannel-1.0.fwsc",
@@ -25953,7 +26525,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 1,
+   "stars": 2,
    "pushed": "2026-11-22T03:40:53Z",
    "branch": "main",
    "head": "cfaa510690e51d8deaaa224b576cdb1e45d7dcf1",
@@ -26470,45 +27042,45 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 0,
-   "pushed": "2026-12-24T05:39:00Z",
+   "stars": 1,
+   "pushed": "2026-12-24T17:40:04Z",
    "branch": "main",
-   "head": "73d07f42a7d1916199de504195eda4442695c272",
+   "head": "9e54d375293c1888cdc9e22c56a39032462dc0fc",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v1.0",
-     "name": "rainfm-1.0-smk37-en.fwsc",
-     "url": "https://github.com/hericdk/RainFM/releases/download/v1.0/rainfm-1.0-smk37-en.fwsc",
+     "tag": "v1.22",
+     "name": "rainfm-1.22-fm1-pt.fwsc",
+     "url": "https://github.com/hericdk/RainFM/releases/download/v1.22/rainfm-1.22-fm1-pt.fwsc",
+     "size": 610076,
+     "prerelease": false,
+     "published": "2026-12-24T17:40:04Z"
+    },
+    {
+     "tag": "v1.22",
+     "name": "rainfm-1.22-smk37-pt.fwsc",
+     "url": "https://github.com/hericdk/RainFM/releases/download/v1.22/rainfm-1.22-smk37-pt.fwsc",
      "size": 651357,
      "prerelease": false,
-     "published": "2026-12-24T05:39:01Z"
+     "published": "2026-12-24T17:40:04Z"
     },
     {
-     "tag": "v1.0",
-     "name": "rainfm-1.0-fm1-en.fwsc",
-     "url": "https://github.com/hericdk/RainFM/releases/download/v1.0/rainfm-1.0-fm1-en.fwsc",
-     "size": 610076,
+     "tag": "v1.22",
+     "name": "rainfm-1.22-smk37-en.fwsc",
+     "url": "https://github.com/hericdk/RainFM/releases/download/v1.22/rainfm-1.22-smk37-en.fwsc",
+     "size": 651357,
      "prerelease": false,
-     "published": "2026-12-24T05:39:01Z"
-    },
-    {
-     "tag": "v1.0",
-     "name": "rainfm-1.0-fm1-pt.fwsc",
-     "url": "https://github.com/hericdk/RainFM/releases/download/v1.0/rainfm-1.0-fm1-pt.fwsc",
-     "size": 610076,
-     "prerelease": false,
-     "published": "2026-12-24T05:39:01Z"
+     "published": "2026-12-24T17:40:04Z"
     }
    ],
    "tree_fwsc": [
-    "release/rainfm-1.0-fm1-en.fwsc",
-    "release/rainfm-1.0-fm1-pt.fwsc",
-    "release/rainfm-1.0-smk37-en.fwsc",
-    "release/rainfm-1.0-smk37-pt.fwsc"
+    "release/rainfm-1.22-fm1-en.fwsc",
+    "release/rainfm-1.22-fm1-pt.fwsc",
+    "release/rainfm-1.22-smk37-en.fwsc",
+    "release/rainfm-1.22-smk37-pt.fwsc"
    ],
    "has_build": true,
    "needs_ci_build": false,
@@ -26759,12 +27331,12 @@
    "hub": {
     "id": "vibezoo",
     "name": "Vibe Zoo",
-    "version": "1.1",
-    "product": "FM-1_27010100",
-    "sha256": "284aa69bb4fa283305597e2def9e687e04f3622381b70fdeb0d6ceee05a6f7b6",
+    "version": "1.2",
+    "product": "FM-1_27010200",
+    "sha256": "4296225bac6a12405c90a0ae2ed16fc76db9223303c5c6e0608284416a452360",
     "size": 616707,
-    "pkg": "fw/vibezoo-1.1.fwsc",
-    "release": "https://github.com/hiddenforest-ent/vibe-zoo/releases/tag/v1.1",
+    "pkg": "fw/vibezoo-1.2.fwsc",
+    "release": "https://github.com/hiddenforest-ent/vibe-zoo/releases/tag/v1.2",
     "kind": "groove"
    },
    "license": "MPL-2.0",
@@ -26772,14 +27344,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-23T20:32:17Z",
+   "pushed": "2026-12-25T02:26:41Z",
    "branch": "main",
-   "head": "0d7022d5c835aadb6b6fa3e728b44d8ff2f15000",
+   "head": "b44eb2d7ea5fd670812b9ed3e056c7c5508f873e",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.2",
+     "name": "vibezoo-1.2.fwsc",
+     "url": "https://github.com/hiddenforest-ent/vibe-zoo/releases/download/v1.2/vibezoo-1.2.fwsc",
+     "size": 616707,
+     "prerelease": false,
+     "published": "2026-12-25T02:26:17Z"
+    },
     {
      "tag": "v1.1",
      "name": "vibezoo-1.1.fwsc",
@@ -26986,7 +27566,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 27,
+   "stars": 28,
    "pushed": "2026-11-12T10:47:05Z",
    "branch": "main",
    "head": "6c24af63aa993fc3eb514de2c70053974c6e8bb4",
@@ -27148,6 +27728,63 @@
    "status": "ok"
   },
   {
+   "id": "hmukhwana__dsb-fm1",
+   "repo": "hmukhwana/dsb-fm1",
+   "url": "https://github.com/hmukhwana/dsb-fm1",
+   "description": "DSB FM-1: beat machine firmware for the M-VAVE FM-1 (GPL-3.0)",
+   "sources": [
+    "hub",
+    "search"
+   ],
+   "hub": {
+    "id": "dsbfm1",
+    "name": "DSB FM-1",
+    "version": "1.0.1-beta",
+    "product": "FM-1_18716",
+    "sha256": "24ed4ec5bd707ccb7dbe0702488a0ca87abfc34be54bc15d6eaa5e525588617b",
+    "size": 610131,
+    "pkg": "fw/dsbfm1-1.0.1-beta.fwsc",
+    "release": "https://github.com/hmukhwana/dsb-fm1/releases/tag/v1.0.1-beta",
+    "kind": "groove"
+   },
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T02:15:23Z",
+   "branch": "main",
+   "head": "8171c395cbff8cccf2d2a60ef55dd27019e7dd23",
+   "has_submodules": false,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0.1-beta",
+     "name": "dsb-fm-1.0.1-beta.fwsc",
+     "url": "https://github.com/hmukhwana/dsb-fm1/releases/download/v1.0.1-beta/dsb-fm-1.0.1-beta.fwsc",
+     "size": 610131,
+     "prerelease": false,
+     "published": "2026-12-25T02:16:32Z"
+    },
+    {
+     "tag": "v1.0-beta",
+     "name": "dsb-fm-1.0-beta.fwsc",
+     "url": "https://github.com/hmukhwana/dsb-fm1/releases/download/v1.0-beta/dsb-fm-1.0-beta.fwsc",
+     "size": 610131,
+     "prerelease": false,
+     "published": "2026-12-25T00:37:35Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/hmukhwana/dsb-fm1",
+   "status": "ok"
+  },
+  {
    "id": "HolidayMan__fm1-ios",
    "repo": "HolidayMan/fm1-ios",
    "url": "https://github.com/HolidayMan/fm1-ios",
@@ -27292,7 +27929,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 861,
+   "stars": 863,
    "pushed": "2026-12-22T07:59:22Z",
    "branch": "main",
    "head": "b8e9fde1197b7491d96a0f1cd992a5b0729f3ff4",
@@ -27955,7 +28592,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 268,
+   "stars": 271,
    "pushed": "2026-12-12T03:32:00Z",
    "branch": "main",
    "head": "8df2d05dd7ded400a22a272ad514db3619814a8b",
@@ -28173,6 +28810,60 @@
    "needs_ci_build": false,
    "buildable": true,
    "path": "firmwares/ImpossibleKnot/bongo-cat-studio",
+   "status": "ok"
+  },
+  {
+   "id": "infoarchivio01-cpu__peak-fm1",
+   "repo": "infoarchivio01-cpu/peak-fm1",
+   "url": "https://github.com/infoarchivio01-cpu/peak-fm1",
+   "description": "PEAK: free custom firmware that turns the M-VAVE FM-1 into an eight-voice synthesizer for techno, dub and ambient, with 254 sounds, a step sequencer, MIDI and USB audio",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "MPL-2.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 1,
+   "pushed": "2026-12-24T22:02:59Z",
+   "branch": "main",
+   "head": "cfe71fe50b18678039932ce24fd8c0d52a662b82",
+   "has_submodules": true,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v0.17",
+     "name": "peak-0.17.fwsc",
+     "url": "https://github.com/infoarchivio01-cpu/peak-fm1/releases/download/v0.17/peak-0.17.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T21:16:45Z"
+    },
+    {
+     "tag": "v0.16",
+     "name": "peak-0.16.fwsc",
+     "url": "https://github.com/infoarchivio01-cpu/peak-fm1/releases/download/v0.16/peak-0.16.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T19:59:27Z"
+    },
+    {
+     "tag": "v0.15",
+     "name": "peak-0.15.fwsc",
+     "url": "https://github.com/infoarchivio01-cpu/peak-fm1/releases/download/v0.15/peak-0.15.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T19:37:57Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/infoarchivio01-cpu/peak-fm1",
    "status": "ok"
   },
   {
@@ -28597,7 +29288,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 1061,
+   "stars": 1067,
    "pushed": "2026-11-04T02:36:41Z",
    "branch": "main",
    "head": "bac9c05ea7627449405aa10e48da21d75b6c8c56",
@@ -28653,7 +29344,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 68,
+   "stars": 69,
    "pushed": "2026-11-26T17:19:42Z",
    "branch": "main",
    "head": "c49c4b94cb1934c33ade4a68c4936be85817d72d",
@@ -28840,11 +29531,11 @@
    "hub": {
     "id": "infekt",
     "name": "InfeKt-FM1",
-    "version": "1.26.0",
-    "product": "FM-1_49012600",
-    "sha256": "ddd534c3d1420aff93e3b83cc39561b5495b89df0118d5171698117986e1e4ed",
+    "version": "1.32.2",
+    "product": "FM-1_49013202",
+    "sha256": "d7ace16418c3e66a7d310bce2e17b91bb8f0265881f5c1b32cc79fac6418da01",
     "size": 628795,
-    "pkg": "fw/infekt-1.26.0-multi-ble.fwsc",
+    "pkg": "fw/infekt-1.32.2.fwsc",
     "release": "https://j0kerpack.github.io/InfeKt-FM1/",
     "kind": "synth"
    },
@@ -28853,9 +29544,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 58,
-   "pushed": "2026-12-24T09:32:09Z",
+   "pushed": "2026-12-24T22:46:04Z",
    "branch": "main",
-   "head": "7590b4fb9e13f36e43182bdb1348a53733ab9f91",
+   "head": "03a595a6212cf11adab174de41a83e3161bfa755",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -30648,7 +31339,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 74,
+   "stars": 76,
    "pushed": "2026-11-27T14:03:10Z",
    "branch": "main",
    "head": "144e131c909aeb47dbd3bfa72fbbc2de2a3383e9",
@@ -31278,9 +31969,9 @@
    "fork_of": "keremimo/melodee",
    "archived": false,
    "stars": 4,
-   "pushed": "2026-12-24T07:52:12Z",
+   "pushed": "2026-12-25T10:30:18Z",
    "branch": "main",
-   "head": "53ce54a656fff96f2328cbca7d8cbf774f275607",
+   "head": "36bbcc3831b9cbf0d43a19d0259b6daa76f8a0eb",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -31471,7 +32162,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 22,
+   "stars": 23,
    "pushed": "2026-12-09T17:52:34Z",
    "branch": "main",
    "head": "8068ba1e2298a00dfeed99692c3f73eab286c0cb",
@@ -32027,12 +32718,12 @@
    "hub": {
     "id": "camelgroove",
     "name": "Camel Groove",
-    "version": "0.2.69-beta",
+    "version": "0.2.70-beta",
     "product": "FM-1_302",
-    "sha256": "04963e3b9ae585935112fd352643b748ccb9937cd57206f41eb797ecbac9f8a2",
+    "sha256": "b86222d962b267576932d01e03717b0caaff7d110455ab48b198c22cf94be28e",
     "size": 609857,
-    "pkg": "fw/camelgroove-0.2.69-beta.fwsc",
-    "release": "https://github.com/JiannisCamel/camel-groove/releases/tag/v0.2.69-beta",
+    "pkg": "fw/camelgroove-0.2.70-beta.fwsc",
+    "release": "https://github.com/JiannisCamel/camel-groove/releases/tag/v0.2.70-beta",
     "kind": "groove"
    },
    "license": "GPL-3.0",
@@ -32040,14 +32731,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T23:22:45Z",
+   "pushed": "2026-12-24T18:03:10Z",
    "branch": "main",
-   "head": "3fb0771ab0edd617c99b825bbeaaabbf6d3aedc7",
+   "head": "cc2962eb0817f4a912a3d6271434f7969b019b34",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v0.2.70-beta",
+     "name": "camel-groove-0.2.70-beta.fwsc",
+     "url": "https://github.com/JiannisCamel/camel-groove/releases/download/v0.2.70-beta/camel-groove-0.2.70-beta.fwsc",
+     "size": 609857,
+     "prerelease": false,
+     "published": "2026-12-24T18:03:10Z"
+    },
     {
      "tag": "v0.2.69-beta",
      "name": "camel-groove-0.2.69-beta.fwsc",
@@ -32063,14 +32762,6 @@
      "size": 609857,
      "prerelease": false,
      "published": "2026-12-22T20:47:38Z"
-    },
-    {
-     "tag": "v0.2.67-beta",
-     "name": "camel-groove-0.2.67-beta.fwsc",
-     "url": "https://github.com/JiannisCamel/camel-groove/releases/download/v0.2.67-beta/camel-groove-0.2.67-beta.fwsc",
-     "size": 609857,
-     "prerelease": false,
-     "published": "2026-12-22T08:42:56Z"
     }
    ],
    "tree_fwsc": [],
@@ -32149,59 +32840,59 @@
    "hub": {
     "id": "livenperf",
     "name": "LIVEnPERF",
-    "version": "2.6",
-    "product": "FM-1_567260",
-    "sha256": "be07b2343e3487e49d5884b1fdb42f918c4bc8c737a98da0c8f6d6d91c0c09f4",
+    "version": "2.6.1",
+    "product": "FM-1_567261",
+    "sha256": "3800ffe3ee8a89e36c72e533530e56110280e190b87751568992a69e63dedaf1",
     "size": 610645,
-    "pkg": "fw/livenperf-2.6.fwsc",
-    "release": "https://github.com/jimmhyaraya/livenperf/releases/tag/v2.6",
+    "pkg": "fw/livenperf-2.6.1.fwsc",
+    "release": "https://github.com/jimmhyaraya/livenperf/releases/tag/v2.6.1",
     "kind": "synth"
    },
    "license": "GPL-3.0",
    "redistributable": true,
    "fork_of": "isod89/sloop-fm1",
    "archived": false,
-   "stars": 0,
-   "pushed": "2026-12-24T10:23:35Z",
+   "stars": 1,
+   "pushed": "2026-12-25T10:14:41Z",
    "branch": "livenperf",
-   "head": "43da07f6a8be4607a8e921ec3cc2c794dbebaa40",
+   "head": "e87a1dbe08d3e5f5762d7af1d976fb045b633ca7",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v2.6",
-     "name": "livenperf-smk37-elite-2.6.fwsc",
-     "url": "https://github.com/jimmhyaraya/livenperf/releases/download/v2.6/livenperf-smk37-elite-2.6.fwsc",
+     "tag": "v2.6.1",
+     "name": "livenperf-smk37-elite-2.6.1.fwsc",
+     "url": "https://github.com/jimmhyaraya/livenperf/releases/download/v2.6.1/livenperf-smk37-elite-2.6.1.fwsc",
      "size": 652002,
      "prerelease": false,
-     "published": "2026-12-23T22:27:45Z"
+     "published": "2026-12-24T21:58:39Z"
     },
     {
-     "tag": "v2.6",
-     "name": "livenperf-fm1-2.6.fwsc",
-     "url": "https://github.com/jimmhyaraya/livenperf/releases/download/v2.6/livenperf-fm1-2.6.fwsc",
+     "tag": "v2.6.1",
+     "name": "livenperf-fm1-2.6.1.fwsc",
+     "url": "https://github.com/jimmhyaraya/livenperf/releases/download/v2.6.1/livenperf-fm1-2.6.1.fwsc",
      "size": 610645,
      "prerelease": false,
-     "published": "2026-12-23T22:27:45Z"
+     "published": "2026-12-24T21:58:39Z"
     },
     {
-     "tag": "v2.6",
-     "name": "livenperf-smk37-2.6.fwsc",
-     "url": "https://github.com/jimmhyaraya/livenperf/releases/download/v2.6/livenperf-smk37-2.6.fwsc",
+     "tag": "v2.6.1",
+     "name": "livenperf-smk37-2.6.1.fwsc",
+     "url": "https://github.com/jimmhyaraya/livenperf/releases/download/v2.6.1/livenperf-smk37-2.6.1.fwsc",
      "size": 651998,
      "prerelease": false,
-     "published": "2026-12-23T22:27:45Z"
+     "published": "2026-12-24T21:58:39Z"
     }
    ],
    "tree_fwsc": [
     "docs/firmware/sloop-2.8.5.fwsc",
-    "docs/install/firmware/livenperf-fm1-2.6.fwsc",
-    "docs/install/firmware/livenperf-smk37-elite-2.6.fwsc",
-    "docs/install/firmware/livenperf-smk37-pro-2.6.fwsc",
-    "docs/yei/install-test/firmware/livenperf-yei-smk37-elite-0.7.3-test.fwsc",
-    "docs/yei/install-test/firmware/livenperf-yei-smk37-pro-0.7.3-test.fwsc",
+    "docs/install/firmware/livenperf-fm1-2.6.1.fwsc",
+    "docs/install/firmware/livenperf-smk37-elite-2.6.1.fwsc",
+    "docs/install/firmware/livenperf-smk37-pro-2.6.1.fwsc",
+    "docs/yei/install-test/firmware/livenperf-yei-smk37-elite-0.7.9-test.fwsc",
+    "docs/yei/install-test/firmware/livenperf-yei-smk37-pro-0.7.9-test.fwsc",
     "docs/yei/install/firmware/livenperf-yei-smk37-elite-0.6.7.fwsc",
     "docs/yei/install/firmware/livenperf-yei-smk37-pro-0.6.7.fwsc"
    ],
@@ -32509,9 +33200,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 94,
-   "pushed": "2026-12-23T10:12:39Z",
+   "pushed": "2026-12-25T10:22:46Z",
    "branch": "main",
-   "head": "2358f4f54eb515f7dc9096b0ee8c732c1b96ac8e",
+   "head": "128de80795fb0f8b6d6e1423e3e29ddaf0413a37",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -33237,50 +33928,50 @@
    "hub": {
     "id": "blueberry",
     "name": "Blueberry",
-    "version": "0.1.6",
+    "version": "0.1.12",
     "product": "FM-1_25830001",
-    "sha256": "91f5c779a84ad3350e37bef41c063a4d336e6a0469163c5f6c42fe8a5236bf8c",
+    "sha256": "206da04bf5c3d7df968de0ffdbc429d1122773f9abd39f98cf555bb7c79927fc",
     "size": 795722,
-    "pkg": "fw/blueberry-0.1.6.fwsc",
-    "release": "https://github.com/Jonathon-S/FM1-Blueberry/releases/tag/v0.1.6",
+    "pkg": "fw/blueberry-0.1.12.fwsc",
+    "release": "https://github.com/Jonathon-S/FM1-Blueberry/releases/tag/v0.1.12",
     "kind": "groove"
    },
    "license": "GPL-3.0",
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 0,
-   "pushed": "2026-12-23T15:06:48Z",
+   "stars": 1,
+   "pushed": "2026-12-24T14:16:25Z",
    "branch": "main",
-   "head": "e53f79da15a6a37674088efdbaf54f46d0f2a1f5",
+   "head": "ac022194db67be130f4482dd769a6210dd27384d",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v0.1.6",
+     "tag": "v0.1.12",
      "name": "FM1-Blueberry.fwsc",
-     "url": "https://github.com/Jonathon-S/FM1-Blueberry/releases/download/v0.1.6/FM1-Blueberry.fwsc",
+     "url": "https://github.com/Jonathon-S/FM1-Blueberry/releases/download/v0.1.12/FM1-Blueberry.fwsc",
      "size": 795722,
      "prerelease": false,
-     "published": "2026-12-22T15:26:07Z"
+     "published": "2026-12-24T14:16:26Z"
     },
     {
-     "tag": "v0.1.5",
+     "tag": "v0.1.11",
      "name": "FM1-Blueberry.fwsc",
-     "url": "https://github.com/Jonathon-S/FM1-Blueberry/releases/download/v0.1.5/FM1-Blueberry.fwsc",
+     "url": "https://github.com/Jonathon-S/FM1-Blueberry/releases/download/v0.1.11/FM1-Blueberry.fwsc",
      "size": 795722,
      "prerelease": false,
-     "published": "2026-12-22T14:53:47Z"
+     "published": "2026-12-24T14:10:03Z"
     },
     {
-     "tag": "v0.1.4",
+     "tag": "v0.1.10",
      "name": "FM1-Blueberry.fwsc",
-     "url": "https://github.com/Jonathon-S/FM1-Blueberry/releases/download/v0.1.4/FM1-Blueberry.fwsc",
+     "url": "https://github.com/Jonathon-S/FM1-Blueberry/releases/download/v0.1.10/FM1-Blueberry.fwsc",
      "size": 795722,
      "prerelease": false,
-     "published": "2026-12-22T14:10:26Z"
+     "published": "2026-12-24T13:39:09Z"
     }
    ],
    "tree_fwsc": [],
@@ -33540,6 +34231,35 @@
    "status": "ok"
   },
   {
+   "id": "jorgeaviles__fm1-firmware",
+   "repo": "jorgeaviles/fm1-firmware",
+   "url": "https://github.com/jorgeaviles/fm1-firmware",
+   "description": "Custom firmware for M-VAVE FM-1",
+   "sources": [
+    "search-fork"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": "benjamuels/UMBRA-LIVE",
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-24T17:44:42Z",
+   "branch": "main",
+   "head": "f7d6080e1f26fc314f009a8b8ba3cd2488279489",
+   "has_submodules": false,
+   "auto_recipe": "felucca",
+   "recipe": "felucca",
+   "prepare": null,
+   "upstream_releases": [],
+   "tree_fwsc": [],
+   "has_build": false,
+   "needs_ci_build": true,
+   "buildable": true,
+   "path": "firmwares/jorgeaviles/fm1-firmware",
+   "status": "ok"
+  },
+  {
    "id": "Josh-McFarlin__boopbox",
    "repo": "Josh-McFarlin/boopbox",
    "url": "https://github.com/Josh-McFarlin/boopbox",
@@ -33692,11 +34412,11 @@
    "hub": {
     "id": "rainbow",
     "name": "Rainbow Mode",
-    "version": "1.1.5-rb19",
+    "version": "1.1.5-rb23.1",
     "product": "FM-1_911",
-    "sha256": "b5225b39008ea28c3ea31fdff68fc63f4043d95fa3cf19b0e7ebbac2f3445aa5",
+    "sha256": "19993be80d4751625fdcf0d96d802821881bcc42a4ec57d3ba5f4243c8e6a92c",
     "size": 610086,
-    "pkg": "fw/rainbow-1.1.5-rb19.fwsc",
+    "pkg": "fw/rainbow-1.1.5-rb23.1.fwsc",
     "release": "https://joshbartlettband-web.github.io/felucca-rainbow/",
     "kind": "other"
    },
@@ -33705,37 +34425,37 @@
    "fork_of": "hugelton/Felucca",
    "archived": false,
    "stars": 37,
-   "pushed": "2026-12-19T07:35:16Z",
+   "pushed": "2026-12-25T06:01:06Z",
    "branch": "main",
-   "head": "1c7328455a09d7876e04fd5ab098e2ebb44b4b73",
+   "head": "fdd15a6d3388f72e03dac18670c23e85759f81ed",
    "has_submodules": true,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "rainbow-19",
-     "name": "rainbow-mode-19-de.fwsc",
-     "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-19/rainbow-mode-19-de.fwsc",
+     "tag": "rainbow-23.1",
+     "name": "rainbow-mode-23.1-fr.fwsc",
+     "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-23.1/rainbow-mode-23.1-fr.fwsc",
      "size": 610086,
      "prerelease": false,
-     "published": "2026-12-19T07:35:16Z"
+     "published": "2026-12-25T05:02:33Z"
     },
     {
-     "tag": "rainbow-19",
-     "name": "rainbow-mode-19-fr.fwsc",
-     "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-19/rainbow-mode-19-fr.fwsc",
+     "tag": "rainbow-23.1",
+     "name": "rainbow-mode-23.1-it.fwsc",
+     "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-23.1/rainbow-mode-23.1-it.fwsc",
      "size": 610086,
      "prerelease": false,
-     "published": "2026-12-19T07:35:16Z"
+     "published": "2026-12-25T05:02:33Z"
     },
     {
-     "tag": "rainbow-19",
-     "name": "rainbow-mode-19-it.fwsc",
-     "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-19/rainbow-mode-19-it.fwsc",
+     "tag": "rainbow-23.1",
+     "name": "rainbow-mode-23.1-es.fwsc",
+     "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-23.1/rainbow-mode-23.1-es.fwsc",
      "size": 610086,
      "prerelease": false,
-     "published": "2026-12-19T07:35:16Z"
+     "published": "2026-12-25T05:02:33Z"
     }
    ],
    "tree_fwsc": [],
@@ -34298,11 +35018,11 @@
    "hub": {
     "id": "jiant",
     "name": "JIANT FM",
-    "version": "V10.9.61",
+    "version": "V10.9.62",
     "product": "FM-1_909",
-    "sha256": "d31370fe76ce027c506e1cffa78e186eba0d2591e8c6b29f6f507691190d21f3",
+    "sha256": "b4f3d4ea510b4a047998f94bda62a37d7cc6626f59e8dc3fb4640c496d5d8c60",
     "size": 717908,
-    "pkg": "fw/jiant-V10.9.61.fwsc",
+    "pkg": "fw/jiant-V10.9.62.fwsc",
     "release": "https://juanjiant-bit.github.io/JIANT/",
     "kind": "groove"
    },
@@ -34310,10 +35030,10 @@
    "redistributable": true,
    "fork_of": "hugelton/Felucca",
    "archived": false,
-   "stars": 323,
-   "pushed": "2026-12-24T10:30:09Z",
+   "stars": 324,
+   "pushed": "2026-12-24T23:22:13Z",
    "branch": "main",
-   "head": "7d7d0cc3868bc0f56f66b545042c2b40091ee5e6",
+   "head": "56d0d0525dc4ee77ead7079daffd85ab6559ef3c",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -34450,9 +35170,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-11-16T16:16:56Z",
+   "pushed": "2026-12-24T14:10:54Z",
    "branch": "main",
-   "head": "b82a6bc3d94f199fb4d4e1416c3001d6f7bc44eb",
+   "head": "d8bef06083310f219a8a6535cd6ad6cfb0fcf5de",
    "has_submodules": true,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -34588,7 +35308,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 107,
+   "stars": 110,
    "pushed": "2026-12-22T19:02:59Z",
    "branch": "main",
    "head": "6e6aeaa62cda3bcb8dc6487d684b00c6f480379f",
@@ -34804,9 +35524,9 @@
    "fork_of": "charlesvestal/fm1-loom",
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-08T15:59:26Z",
+   "pushed": "2026-12-25T04:34:46Z",
    "branch": "main",
-   "head": "e1dcb026d9c4659233dba3ec76933004a9457800",
+   "head": "5f106c383f612e7874de2cfe91340eb80256d411",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
@@ -34862,9 +35582,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T18:34:41Z",
+   "pushed": "2026-12-24T18:59:50Z",
    "branch": "main",
-   "head": "7a568c4b0fb4c81f8cf99b3fb219289cfc877d75",
+   "head": "cbb488beffacbd1fe280611ac7fd977ee0522055",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
@@ -35335,7 +36055,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 248,
+   "stars": 249,
    "pushed": "2026-12-08T20:20:24Z",
    "branch": "main",
    "head": "73b54d4946c945a17b28bd99462dbaa07afecca2",
@@ -36416,14 +37136,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-23T14:14:54Z",
+   "pushed": "2026-12-25T09:29:37Z",
    "branch": "main",
-   "head": "3dbbf04247e07c2756c7a396015d648b098a07d4",
+   "head": "e5a08461fc0f4e25275ff370bd58f15b9df0066a",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v0.9.1",
+     "name": "afterburner-0.9.1.fwsc",
+     "url": "https://github.com/kink80/afterburner-fm1/releases/download/v0.9.1/afterburner-0.9.1.fwsc",
+     "size": 610082,
+     "prerelease": false,
+     "published": "2026-12-25T09:30:45Z"
+    },
     {
      "tag": "v0.9.0",
      "name": "afterburner-0.9.0.fwsc",
@@ -36439,14 +37167,6 @@
      "size": 610082,
      "prerelease": true,
      "published": "2026-12-22T15:27:48Z"
-    },
-    {
-     "tag": "v0.7.0",
-     "name": "afterburner-0.7.0.fwsc",
-     "url": "https://github.com/kink80/afterburner-fm1/releases/download/v0.7.0/afterburner-0.7.0.fwsc",
-     "size": 610082,
-     "prerelease": true,
-     "published": "2026-12-22T14:41:23Z"
     }
    ],
    "tree_fwsc": [],
@@ -36552,6 +37272,35 @@
    "status": "ok"
   },
   {
+   "id": "Klokwurk__skipp",
+   "repo": "Klokwurk/skipp",
+   "url": "https://github.com/Klokwurk/skipp",
+   "description": "Six-track groovebox firmware for the M-VAVE FM-1: 14 synth and drum engines, a 64-step sequencer, instant pattern variations, USB sampling from a phone, computer or thumb drive, and a browser editor. Based on Skiff, built on Felucca.",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T06:01:37Z",
+   "branch": "main",
+   "head": "d345bd0284e4ef259698a643e9647568f57a70ab",
+   "has_submodules": false,
+   "auto_recipe": "felucca",
+   "recipe": "felucca",
+   "prepare": null,
+   "upstream_releases": [],
+   "tree_fwsc": [],
+   "has_build": false,
+   "needs_ci_build": true,
+   "buildable": true,
+   "path": "firmwares/Klokwurk/skipp",
+   "status": "ok"
+  },
+  {
    "id": "kmplngj__Felucca",
    "repo": "kmplngj/Felucca",
    "url": "https://github.com/kmplngj/Felucca",
@@ -36587,6 +37336,54 @@
    "needs_ci_build": false,
    "buildable": true,
    "path": "firmwares/kmplngj/Felucca",
+   "status": "ok"
+  },
+  {
+   "id": "KMVWILHELM__gup-fm1-firmware",
+   "repo": "KMVWILHELM/gup-fm1-firmware",
+   "url": "https://github.com/KMVWILHELM/gup-fm1-firmware",
+   "description": "Free custom firmware for the M-VAVE FM-1 synth: eight playful instruments, each with its own animated screens. Built on h1 by Jake Handy.",
+   "sources": [
+    "hub"
+   ],
+   "hub": {
+    "id": "gup",
+    "name": "GUP",
+    "version": "1.1.1",
+    "product": "FM-1_487010101",
+    "sha256": "709172df66ffee322b97b01e4b4bb277bee992b94d1d195abe554abd28a54709",
+    "size": 616099,
+    "pkg": "fw/gup-1.1.1.fwsc",
+    "release": "https://github.com/KMVWILHELM/gup/releases/tag/v1.1.1",
+    "kind": "synth"
+   },
+   "license": "MIT",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T07:42:20Z",
+   "branch": "main",
+   "head": "aa200add1ba9e35ec62bd24abf9101c3729e2967",
+   "has_submodules": true,
+   "auto_recipe": "build-sh",
+   "recipe": "build-sh",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.1.1",
+     "name": "gup-1.1.1.fwsc",
+     "url": "https://github.com/KMVWILHELM/gup-fm1-firmware/releases/download/v1.1.1/gup-1.1.1.fwsc",
+     "size": 616099,
+     "prerelease": false,
+     "published": "2026-12-25T06:30:07Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/KMVWILHELM/gup-fm1-firmware",
    "status": "ok"
   },
   {
@@ -38143,9 +38940,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 4,
-   "pushed": "2026-12-01T13:16:28Z",
+   "pushed": "2026-12-24T15:48:01Z",
    "branch": "main",
-   "head": "d6ee3e95d29ca3e49076c15bf8fe1fc874239ab8",
+   "head": "1afea50eeb08b8c4af134b9764a83317ca614869",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -39773,9 +40570,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T13:09:09Z",
+   "pushed": "2026-12-24T11:54:03Z",
    "branch": "main",
-   "head": "ed141e8945026041a7c87e578f9a50661f3b543a",
+   "head": "69d09a7bbf0e398f5ec8aa02fe1975129903fafc",
    "has_submodules": false,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
@@ -39787,7 +40584,7 @@
      "url": "https://github.com/maestroaamann/fm1-cz-lyra/releases/download/v1.0.0/cz-lyra-1.0.0.fwsc",
      "size": 616895,
      "prerelease": false,
-     "published": "2026-12-23T13:10:45Z"
+     "published": "2026-12-24T11:55:53Z"
     },
     {
      "tag": "v1.0.0",
@@ -39795,7 +40592,7 @@
      "url": "https://github.com/maestroaamann/fm1-cz-lyra/releases/download/v1.0.0/cz-lyra-usb-1.0.0.fwsc",
      "size": 616895,
      "prerelease": false,
-     "published": "2026-12-23T13:10:45Z"
+     "published": "2026-12-24T11:55:53Z"
     }
    ],
    "tree_fwsc": [
@@ -40950,12 +41747,12 @@
    "hub": {
     "id": "muckefm",
     "name": "MUCKE FM",
-    "version": "0.8.35",
-    "product": "FM-1_6633000835",
-    "sha256": "3bd78e8b4f74faa699d97c0714c8d0ae1caaea389e1edfabd7ea81204eab3fc2",
+    "version": "0.8.43",
+    "product": "FM-1_6633000843",
+    "sha256": "603d081dca005d173a4ed229e3afa6652d1b847471109a9e5edaf6da9cf81792",
     "size": 612223,
-    "pkg": "fw/muckefm-0.8.35.fwsc",
-    "release": "https://github.com/marcvannuffel/MuckeFM/releases/tag/v0.8.35",
+    "pkg": "fw/muckefm-0.8.43.fwsc",
+    "release": "https://github.com/marcvannuffel/MuckeFM/releases/tag/v0.8.43",
     "kind": "groove"
    },
    "license": "MPL-2.0",
@@ -40963,37 +41760,37 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-24T09:16:53Z",
+   "pushed": "2026-12-25T07:52:54Z",
    "branch": "main",
-   "head": "32f54b40cbbec0111e905f2c9a4b03173c8b303d",
+   "head": "2217bf423a943f45accf3d69381a1ad991344086",
    "has_submodules": true,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v0.8.36",
+     "tag": "v0.8.43",
      "name": "muckefm-fm1.fwsc",
-     "url": "https://github.com/marcvannuffel/MuckeFM/releases/download/v0.8.36/muckefm-fm1.fwsc",
+     "url": "https://github.com/marcvannuffel/MuckeFM/releases/download/v0.8.43/muckefm-fm1.fwsc",
      "size": 612223,
      "prerelease": true,
-     "published": "2026-12-24T09:15:16Z"
+     "published": "2026-12-25T00:17:16Z"
     },
     {
-     "tag": "v0.8.35",
+     "tag": "v0.8.42",
      "name": "muckefm-fm1.fwsc",
-     "url": "https://github.com/marcvannuffel/MuckeFM/releases/download/v0.8.35/muckefm-fm1.fwsc",
+     "url": "https://github.com/marcvannuffel/MuckeFM/releases/download/v0.8.42/muckefm-fm1.fwsc",
      "size": 612223,
      "prerelease": true,
-     "published": "2026-12-23T21:42:52Z"
+     "published": "2026-12-24T22:47:36Z"
     },
     {
-     "tag": "v0.8.34",
+     "tag": "v0.8.41",
      "name": "muckefm-fm1.fwsc",
-     "url": "https://github.com/marcvannuffel/MuckeFM/releases/download/v0.8.34/muckefm-fm1.fwsc",
+     "url": "https://github.com/marcvannuffel/MuckeFM/releases/download/v0.8.41/muckefm-fm1.fwsc",
      "size": 612223,
      "prerelease": true,
-     "published": "2026-12-23T17:43:32Z"
+     "published": "2026-12-24T16:33:03Z"
     }
    ],
    "tree_fwsc": [],
@@ -41325,7 +42122,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 16,
+   "stars": 17,
    "pushed": "2026-10-16T17:02:00Z",
    "branch": "main",
    "head": "5117c27f094f9aa028dc663abaa2b3d61a3dbaa5",
@@ -42060,7 +42857,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 0,
+   "stars": 1,
    "pushed": "2026-12-23T03:09:58Z",
    "branch": "main",
    "head": "5895f833b5c69d6b6b75c9da0457769f998955ca",
@@ -43575,6 +44372,54 @@
    "status": "ok"
   },
   {
+   "id": "Modwavelabs__turbo-guys",
+   "repo": "Modwavelabs/turbo-guys",
+   "url": "https://github.com/Modwavelabs/turbo-guys",
+   "description": "Turn your M-VAVE FM-1 into a pocket-sized automotive engine simulator. An experimental firmware by Modwave Labs.",
+   "sources": [
+    "hub"
+   ],
+   "hub": {
+    "id": "turboguys",
+    "name": "Turbo Guys",
+    "version": "1.0.0",
+    "product": "FM-1_986010000",
+    "sha256": "e03fb654ec311d124242716b88c10c785e7401aef39cc764f9d7a239caba8198",
+    "size": 614938,
+    "pkg": "fw/turboguys-1.0.0.fwsc",
+    "release": "https://github.com/Modwavelabs/turbo-guys/releases/tag/v1.0.0",
+    "kind": "other"
+   },
+   "license": "MPL-2.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T07:15:52Z",
+   "branch": "main",
+   "head": "5b26fc43d93acb2c154ab8c22510697fcca9b343",
+   "has_submodules": false,
+   "auto_recipe": "build-sh",
+   "recipe": "build-sh",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0.0",
+     "name": "TURBO-GUYS-1.0.fwsc",
+     "url": "https://github.com/Modwavelabs/turbo-guys/releases/download/v1.0.0/TURBO-GUYS-1.0.fwsc",
+     "size": 614938,
+     "prerelease": false,
+     "published": "2026-12-25T05:33:09Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/Modwavelabs/turbo-guys",
+   "status": "ok"
+  },
+  {
    "id": "Mojotechnical__felucca-canvas",
    "repo": "Mojotechnical/felucca-canvas",
    "url": "https://github.com/Mojotechnical/felucca-canvas",
@@ -43645,7 +44490,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 0,
+   "stars": 1,
    "pushed": "2026-12-19T12:13:26Z",
    "branch": "main",
    "head": "a94f04a19f03b52da25f5501fb88101a711dcccd",
@@ -45672,35 +46517,6 @@
    "status": "ok"
   },
   {
-   "id": "notzna__FM1-Animatek-Launchkey",
-   "repo": "notzna/FM1-Animatek-Launchkey",
-   "url": "https://github.com/notzna/FM1-Animatek-Launchkey",
-   "description": "Firmwares de Animatek para el M-VAVE FM-1 (ATEK303) e investigación de la plataforma with support for Novation Launchkey Mini MK3",
-   "sources": [
-    "search-fork"
-   ],
-   "hub": null,
-   "license": "GPL-3.0",
-   "redistributable": true,
-   "fork_of": "animatek/FM1-Animatek",
-   "archived": false,
-   "stars": 0,
-   "pushed": "2026-12-08T18:02:58Z",
-   "branch": "main",
-   "head": "a9f70341dbe40b1dda604f9677ef0f3f1bd4d432",
-   "has_submodules": true,
-   "auto_recipe": "none",
-   "recipe": "none",
-   "prepare": null,
-   "upstream_releases": [],
-   "tree_fwsc": [],
-   "has_build": false,
-   "needs_ci_build": false,
-   "buildable": false,
-   "path": "firmwares/notzna/FM1-Animatek-Launchkey",
-   "status": "ok"
-  },
-  {
    "id": "NoxBright__GlyphBox-FM-1-Pocket",
    "repo": "NoxBright/GlyphBox-FM-1-Pocket",
    "url": "https://github.com/NoxBright/GlyphBox-FM-1-Pocket",
@@ -46254,11 +47070,11 @@
    "hub": {
     "id": "tonitor",
     "name": "Tonitor",
-    "version": "2026.12.17",
+    "version": "2026.12.25",
     "product": "FM-1_700",
-    "sha256": "c5d8838dc39505be4948f5ce4583c734bbec5130912e59f3a83d91ad73d26f79",
+    "sha256": "a9abcd77fb6fc401fa3ee68c82f281be70a8f942e86d3ab66efab3c1b4fd9a04",
     "size": 610014,
-    "pkg": "fw/tonitor-2026.11.10.fwsc",
+    "pkg": "fw/tonitor-2026.12.25.fwsc",
     "release": "https://nzimas.github.io/tonitor/",
     "kind": "synth"
    },
@@ -46267,9 +47083,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 43,
-   "pushed": "2026-12-17T19:46:21Z",
+   "pushed": "2026-12-25T07:15:27Z",
    "branch": "main",
-   "head": "a1d716d93a6161aed2ca9fe2e1f7e70cf3722169",
+   "head": "d4b393d8649885911e8e8ecadb7ddaa72f8002d5",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -47352,12 +48168,12 @@
    "hub": {
     "id": "duell",
     "name": "DUELL",
-    "version": "1.6.1",
+    "version": "1.6.2",
     "product": "FM-1_901",
-    "sha256": "328900f324328b645dd4bc8f5296d31196be31e4e77eb87ad121b25ce90efb04",
+    "sha256": "617409012540e449faa040478b88702dbf78778fe88f9d9624ed4121210d47da",
     "size": 615153,
-    "pkg": "fw/duell-1.6.1.fwsc",
-    "release": "https://github.com/oscillr/DUELL/releases/tag/v1.6.1",
+    "pkg": "fw/duell-1.6.2.fwsc",
+    "release": "https://github.com/oscillr/DUELL/releases/tag/v1.6.2",
     "kind": "synth"
    },
    "license": "GPL-3.0",
@@ -47365,37 +48181,37 @@
    "fork_of": null,
    "archived": false,
    "stars": 26,
-   "pushed": "2026-12-24T00:34:36Z",
+   "pushed": "2026-12-24T15:51:21Z",
    "branch": "main",
-   "head": "c46b0e8e507102f24b603c7912ddac089df863dd",
+   "head": "01832e99aa384c4e32d06fde0c5ae51e294b1f9d",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v1.6.1",
-     "name": "duell-1.6.1-smk37-elite.fwsc",
-     "url": "https://github.com/oscillr/DUELL/releases/download/v1.6.1/duell-1.6.1-smk37-elite.fwsc",
-     "size": 656321,
-     "prerelease": false,
-     "published": "2026-12-24T00:36:59Z"
-    },
-    {
-     "tag": "v1.6.1",
-     "name": "duell-1.6.1-smk37-mke.fwsc",
-     "url": "https://github.com/oscillr/DUELL/releases/download/v1.6.1/duell-1.6.1-smk37-mke.fwsc",
-     "size": 656317,
-     "prerelease": false,
-     "published": "2026-12-24T00:36:59Z"
-    },
-    {
-     "tag": "v1.6.1",
-     "name": "duell-1.6.1.fwsc",
-     "url": "https://github.com/oscillr/DUELL/releases/download/v1.6.1/duell-1.6.1.fwsc",
+     "tag": "v1.6.2",
+     "name": "duell-1.6.2.fwsc",
+     "url": "https://github.com/oscillr/DUELL/releases/download/v1.6.2/duell-1.6.2.fwsc",
      "size": 615153,
      "prerelease": false,
-     "published": "2026-12-24T00:36:59Z"
+     "published": "2026-12-24T15:53:46Z"
+    },
+    {
+     "tag": "v1.6.2",
+     "name": "duell-1.6.2-smk37-elite.fwsc",
+     "url": "https://github.com/oscillr/DUELL/releases/download/v1.6.2/duell-1.6.2-smk37-elite.fwsc",
+     "size": 656321,
+     "prerelease": false,
+     "published": "2026-12-24T15:53:46Z"
+    },
+    {
+     "tag": "v1.6.2",
+     "name": "duell-1.6.2-smk37-mke.fwsc",
+     "url": "https://github.com/oscillr/DUELL/releases/download/v1.6.2/duell-1.6.2-smk37-mke.fwsc",
+     "size": 656317,
+     "prerelease": false,
+     "published": "2026-12-24T15:53:46Z"
     }
    ],
    "tree_fwsc": [],
@@ -48688,9 +49504,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 13,
-   "pushed": "2026-12-23T22:09:56Z",
+   "pushed": "2026-12-25T10:08:56Z",
    "branch": "main",
-   "head": "29c20c814d0f4fa575a603f67d3eff7ad1b350fd",
+   "head": "cc1c3c92615b98080690ac11d451744ff5682f72",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -48811,9 +49627,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 2,
-   "pushed": "2026-12-24T04:52:39Z",
+   "pushed": "2026-12-25T06:41:48Z",
    "branch": "main",
-   "head": "185aba2fcaee1221b59f2b5440ac81d399139239",
+   "head": "487ec0aa353f0ea4fe86b765228229e252b132a4",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -49786,14 +50602,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 28,
-   "pushed": "2026-12-16T21:22:19Z",
+   "pushed": "2026-12-24T23:03:12Z",
    "branch": "main",
-   "head": "5ed6d6dbcfa84c588f69b14c9978531720dcfabc",
+   "head": "6884b6c8db5e6d6a7dfb9c547f2c95df3ea87c6a",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.1.1-opt",
+     "name": "tono-1.1.1-opt.fwsc",
+     "url": "https://github.com/pietrobolcato/tono/releases/download/v1.1.1-opt/tono-1.1.1-opt.fwsc",
+     "size": 610113,
+     "prerelease": false,
+     "published": "2026-12-24T23:03:18Z"
+    },
     {
      "tag": "v1.1-opt",
      "name": "tono-1.1-opt.fwsc",
@@ -49809,14 +50633,6 @@
      "size": 610113,
      "prerelease": false,
      "published": "2026-12-16T03:26:52Z"
-    },
-    {
-     "tag": "v0.99.9-opt",
-     "name": "tono-0.99.9-opt.fwsc",
-     "url": "https://github.com/pietrobolcato/tono/releases/download/v0.99.9-opt/tono-0.99.9-opt.fwsc",
-     "size": 610113,
-     "prerelease": false,
-     "published": "2026-12-15T00:55:17Z"
     }
    ],
    "tree_fwsc": [],
@@ -50660,9 +51476,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-11T22:06:22Z",
+   "pushed": "2026-12-24T19:34:55Z",
    "branch": "main",
-   "head": "19f2accb3fcbe3955714755b8f5ff65023b8fe32",
+   "head": "31a391ff4ab66fa0230464d14ccbc0bc8ab0178e",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
@@ -50807,12 +51623,12 @@
    "hub": {
     "id": "choppah",
     "name": "CHOPPAH",
-    "version": "1.6",
-    "product": "FM-1_86010600",
-    "sha256": "3cf26852f444832ae81d5231cee3c31c5579a4cd8227ffc8148e9c9e82dfd128",
-    "size": 616015,
-    "pkg": "fw/choppah-1.6.fwsc",
-    "release": "https://github.com/profikid/fm1-break-choppah/releases/tag/v1.6",
+    "version": "2.0",
+    "product": "FM-1_86020000",
+    "sha256": "351d785ebc236a51f061af5d60b230386ebbe79eecd97f87d5ef018441ea0531",
+    "size": 616091,
+    "pkg": "fw/choppah-2.0.fwsc",
+    "release": "https://github.com/profikid/fm1-break-choppah/releases/tag/v2.0",
     "kind": "drums"
    },
    "license": "MPL-2.0",
@@ -50820,14 +51636,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 34,
-   "pushed": "2026-12-24T07:24:52Z",
+   "pushed": "2026-12-25T09:26:51Z",
    "branch": "main",
-   "head": "8081cd83e038baafbd207bfd59cf456bad5e42af",
+   "head": "b8d949161c2eeb08a16afaf30ec62e22236c5de1",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v2.0",
+     "name": "choppah-2.0.fwsc",
+     "url": "https://github.com/profikid/fm1-break-choppah/releases/download/v2.0/choppah-2.0.fwsc",
+     "size": 616091,
+     "prerelease": false,
+     "published": "2026-12-25T03:57:48Z"
+    },
     {
      "tag": "v1.6",
      "name": "choppah-1.6.fwsc",
@@ -50843,14 +51667,6 @@
      "size": 616015,
      "prerelease": false,
      "published": "2026-11-23T07:28:03Z"
-    },
-    {
-     "tag": "v1.5.5",
-     "name": "choppah-1.5.5.fwsc",
-     "url": "https://github.com/profikid/fm1-break-choppah/releases/download/v1.5.5/choppah-1.5.5.fwsc",
-     "size": 616015,
-     "prerelease": false,
-     "published": "2026-11-23T05:01:58Z"
     }
    ],
    "tree_fwsc": [],
@@ -51182,9 +51998,9 @@
    "fork_of": "oscillr/DUELL",
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T00:04:28Z",
+   "pushed": "2026-12-25T10:40:31Z",
    "branch": "jam11",
-   "head": "bf963e84948654866c464f79796996738d12ef0d",
+   "head": "de072b2022110f8638717003ce416297b4cc4e25",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -52684,6 +53500,70 @@
    "status": "ok"
   },
   {
+   "id": "Rastapopolix__soft-wax",
+   "repo": "Rastapopolix/soft-wax",
+   "url": "https://github.com/Rastapopolix/soft-wax",
+   "description": "A dub techno chord tool for the FM-1",
+   "sources": [
+    "hub"
+   ],
+   "hub": {
+    "id": "softwax",
+    "name": "Soft Wax",
+    "version": "1.2",
+    "product": "FM-1_382",
+    "sha256": "d502011fcfe4060378031e7f09dd788daaea486c6d87997826797607405d8f40",
+    "size": 610617,
+    "pkg": "fw/softwax-1.2.fwsc",
+    "release": "https://github.com/Rastapopolix/soft-wax/releases/tag/v1.2",
+    "kind": "chords"
+   },
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 2,
+   "pushed": "2026-12-25T10:41:06Z",
+   "branch": "main",
+   "head": "3dc681e1f536879729492ced9b3a409a8dec50c8",
+   "has_submodules": true,
+   "auto_recipe": "build-sh",
+   "recipe": "build-sh",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "dev",
+     "name": "softwax.fwsc",
+     "url": "https://github.com/Rastapopolix/soft-wax/releases/download/dev/softwax.fwsc",
+     "size": 610617,
+     "prerelease": true,
+     "published": "2026-12-16T20:25:42Z"
+    },
+    {
+     "tag": "v1.2",
+     "name": "softwax-1.2.fwsc",
+     "url": "https://github.com/Rastapopolix/soft-wax/releases/download/v1.2/softwax-1.2.fwsc",
+     "size": 610617,
+     "prerelease": false,
+     "published": "2026-12-25T03:54:36Z"
+    },
+    {
+     "tag": "v1.1",
+     "name": "softwax-1.1.fwsc",
+     "url": "https://github.com/Rastapopolix/soft-wax/releases/download/v1.1/softwax-1.1.fwsc",
+     "size": 610617,
+     "prerelease": false,
+     "published": "2026-12-24T12:13:00Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/Rastapopolix/soft-wax",
+   "status": "ok"
+  },
+  {
    "id": "Rastapopolix__tessera",
    "repo": "Rastapopolix/tessera",
    "url": "https://github.com/Rastapopolix/tessera",
@@ -52708,9 +53588,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 48,
-   "pushed": "2026-12-24T07:57:26Z",
+   "pushed": "2026-12-25T10:40:25Z",
    "branch": "main",
-   "head": "41a1a42ade56bf9b97537057ebcf120fea201d8c",
+   "head": "8089d07f7941c17328adcef9088acf112e260002",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
@@ -52802,9 +53682,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T20:41:40Z",
+   "pushed": "2026-12-24T20:39:25Z",
    "branch": "main",
-   "head": "a00b992ea77691aca76b17e8d69f770c31833e32",
+   "head": "961ca7d5ce91ea9f49b9dff9247af5b2cd54f31b",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -54948,6 +55828,56 @@
    "status": "ok"
   },
   {
+   "id": "saeen007__Acoustic-Guitar",
+   "repo": "saeen007/Acoustic-Guitar",
+   "url": "https://github.com/saeen007/Acoustic-Guitar",
+   "description": null,
+   "sources": [
+    "hub"
+   ],
+   "hub": {
+    "id": "acousticguitar",
+    "name": "Acoustic Guitar",
+    "version": "1.0",
+    "product": "FM-1_418010000",
+    "sha256": "2253ad52dd3a8af5824d4c5c4417fe23196c19f2612a38b37baf6e923a74f9d5",
+    "size": 616895,
+    "pkg": "fw/acousticguitar-1.0.fwsc",
+    "release": "https://github.com/saeen007/Acoustic-Guitar/releases/tag/v1.0",
+    "kind": "synth"
+   },
+   "license": "MPL-2.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 1,
+   "pushed": "2026-12-24T13:51:25Z",
+   "branch": "main",
+   "head": "8909169be291df524e8588c99761368c9a69f195",
+   "has_submodules": false,
+   "auto_recipe": "build-sh",
+   "recipe": "build-sh",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0",
+     "name": "acoustic-guitar-1.0.fwsc",
+     "url": "https://github.com/saeen007/Acoustic-Guitar/releases/download/v1.0/acoustic-guitar-1.0.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T13:51:26Z"
+    }
+   ],
+   "tree_fwsc": [
+    "releases/acoustic-guitar-1.0.fwsc"
+   ],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/saeen007/Acoustic-Guitar",
+   "status": "ok"
+  },
+  {
    "id": "saeen007__AFTAB",
    "repo": "saeen007/AFTAB",
    "url": "https://github.com/saeen007/AFTAB",
@@ -54958,12 +55888,12 @@
    "hub": {
     "id": "aftabthesun",
     "name": "AFTAB (The SUN)",
-    "version": "1.7.6",
+    "version": "1.7.7",
     "product": "FM-1_7700",
-    "sha256": "2c7d5c8111e63860ccad0ee3448636a11227ae4c10221fae0974c9d61ebde165",
+    "sha256": "61da901567d63e60c50a023268fa241048cf8992454481693bc9aa5627190d0c",
     "size": 616895,
-    "pkg": "fw/aftabthesun-1.7.6.fwsc",
-    "release": "https://github.com/saeen007/AFTAB/releases/tag/v1.7.6",
+    "pkg": "fw/aftabthesun-1.7.7.fwsc",
+    "release": "https://github.com/saeen007/AFTAB/releases/tag/v1.7.7",
     "kind": "groove"
    },
    "license": "GPL-3.0",
@@ -54971,14 +55901,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T04:23:01Z",
+   "pushed": "2026-12-25T09:44:15Z",
    "branch": "main",
-   "head": "a6faefc7c08ea13c903a6b870f19954a5228b8ed",
+   "head": "0304e47e3f63a2c3a5166cc6af2bdbff85b7e2e2",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.7.7",
+     "name": "aftab-1.7.7.fwsc",
+     "url": "https://github.com/saeen007/AFTAB/releases/download/v1.7.7/aftab-1.7.7.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T16:40:08Z"
+    },
     {
      "tag": "v1.7.6",
      "name": "aftab-1.7.6.fwsc",
@@ -54994,14 +55932,6 @@
      "size": 616895,
      "prerelease": false,
      "published": "2026-12-23T12:56:32Z"
-    },
-    {
-     "tag": "v1.7.2",
-     "name": "aftab-1.7.2.fwsc",
-     "url": "https://github.com/saeen007/AFTAB/releases/download/v1.7.2/aftab-1.7.2.fwsc",
-     "size": 616895,
-     "prerelease": false,
-     "published": "2026-12-22T17:01:03Z"
     }
    ],
    "tree_fwsc": [
@@ -55064,7 +55994,8 @@
    "url": "https://github.com/saeen007/EAR-Training",
    "description": "FM-1 firmware to help ear training. A patch is played and you have to match the settings.",
    "sources": [
-    "hub"
+    "hub",
+    "search"
    ],
    "hub": {
     "id": "eartraining",
@@ -55081,7 +56012,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 1,
+   "stars": 2,
    "pushed": "2026-12-20T10:53:20Z",
    "branch": "main",
    "head": "591ca4422ba911eb2a3d7f1dac06d60b7fe015c8",
@@ -55119,12 +56050,12 @@
    "hub": {
     "id": "fmatari",
     "name": "FM-ATARI",
-    "version": "1.0.1",
-    "product": "FM-1_272010001",
-    "sha256": "f8b0175821e0668933d0693abdccb283a387825f3f66599a911024e465929412",
+    "version": "2.1",
+    "product": "FM-1_272020100",
+    "sha256": "cee8e913b061ff0649a60324750de93a8becc917d6d71cd821e59c26bd10efe2",
     "size": 616895,
-    "pkg": "fw/fmatari-1.0.1.fwsc",
-    "release": "https://github.com/saeen007/FM-ATARI/releases/tag/v1.0.1",
+    "pkg": "fw/fmatari-2.1.fwsc",
+    "release": "https://github.com/saeen007/FM-ATARI/releases/tag/v2.1",
     "kind": "other"
    },
    "license": "GPL-3.0",
@@ -55132,35 +56063,47 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T10:33:54Z",
+   "pushed": "2026-12-25T09:52:57Z",
    "branch": "main",
-   "head": "c4c6fe630cfec8072b89e573d6e79f6a0c407fd1",
+   "head": "0e89f1f29a636f1db0d88f1709a1c710fad43d88",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v1.0.1",
-     "name": "arcade-1.0.1.fwsc",
-     "url": "https://github.com/saeen007/FM-ATARI/releases/download/v1.0.1/arcade-1.0.1.fwsc",
+     "tag": "v2.2",
+     "name": "arcade-2.2.fwsc",
+     "url": "https://github.com/saeen007/FM-ATARI/releases/download/v2.2/arcade-2.2.fwsc",
      "size": 616895,
      "prerelease": false,
-     "published": "2026-12-24T08:43:07Z"
+     "published": "2026-12-25T09:52:58Z"
     },
     {
-     "tag": "v1.0",
-     "name": "arcade-1.0.fwsc",
-     "url": "https://github.com/saeen007/FM-ATARI/releases/download/v1.0/arcade-1.0.fwsc",
+     "tag": "v2.1",
+     "name": "arcade-2.1.fwsc",
+     "url": "https://github.com/saeen007/FM-ATARI/releases/download/v2.1/arcade-2.1.fwsc",
      "size": 616895,
      "prerelease": false,
-     "published": "2026-12-24T08:34:15Z"
+     "published": "2026-12-24T13:20:11Z"
+    },
+    {
+     "tag": "v2.0.1",
+     "name": "arcade-2.0.1.fwsc",
+     "url": "https://github.com/saeen007/FM-ATARI/releases/download/v2.0.1/arcade-2.0.1.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T11:08:00Z"
     }
    ],
    "tree_fwsc": [
     "builds/arcade-dev.fwsc",
     "releases/arcade-1.0.1.fwsc",
-    "releases/arcade-1.0.fwsc"
+    "releases/arcade-1.0.fwsc",
+    "releases/arcade-2.0.1.fwsc",
+    "releases/arcade-2.0.fwsc",
+    "releases/arcade-2.1.fwsc",
+    "releases/arcade-2.2.fwsc"
    ],
    "has_build": true,
    "needs_ci_build": false,
@@ -55259,9 +56202,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-08T22:22:02Z",
+   "pushed": "2026-12-25T04:32:13Z",
    "branch": "main",
-   "head": "664f5d604a2cad17b1865fe32fc0478b13a3a7a3",
+   "head": "32ca75072dec9b4ea1dd7cfc0ce2700d7d36a9bb",
    "has_submodules": false,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
@@ -55315,9 +56258,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-10T04:11:21Z",
+   "pushed": "2026-12-25T04:32:48Z",
    "branch": "main",
-   "head": "a6d3b4e4dab86fd9303f1f5c72cb3a2b3caed69b",
+   "head": "adbd2555f0d066efdb7f98f646d45655a4f708fc",
    "has_submodules": false,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
@@ -55371,9 +56314,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-17T23:08:51Z",
+   "pushed": "2026-12-24T16:32:20Z",
    "branch": "generative-instrument",
-   "head": "b6636a9a2376a1c09c459ad0c66115935ddd35b0",
+   "head": "1ccdb16eead8d629f4fcabec37986a806564069d",
    "has_submodules": true,
    "auto_recipe": "build-sh",
    "recipe": "build-sh",
@@ -56171,7 +57114,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 55,
+   "stars": 56,
    "pushed": "2026-12-09T17:57:45Z",
    "branch": "main",
    "head": "d6a40fdb2285069521ea5cda0a9e8c1b08286b55",
@@ -57460,7 +58403,7 @@
    ],
    "hub": {
     "id": "prism",
-    "name": "PRISM",
+    "name": "PRISM (inspired by ALM MCO MkII)",
     "version": "1.2",
     "product": "FM-1_422",
     "sha256": "8b1ccc0bf2e2976428023c92f2ac62f0d845ef01d70b20dc7a6a505e42749d27",
@@ -57474,9 +58417,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T05:19:26Z",
+   "pushed": "2026-12-24T13:12:56Z",
    "branch": "main",
-   "head": "13474fb914f664dcc2e774a94959f6db3f9c4647",
+   "head": "7873ff432439b7ae980abf486755b27064e47a60",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -57557,7 +58500,7 @@
    "fork_of": "isod89/sloop-fm1",
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T22:11:33Z",
+   "pushed": "2026-12-24T15:31:10Z",
    "branch": "main",
    "head": "bac9c05ea7627449405aa10e48da21d75b6c8c56",
    "has_submodules": false,
@@ -59656,12 +60599,12 @@
    "hub": {
     "id": "helios",
     "name": "Helios",
-    "version": "1.4",
-    "product": "FM-1_9614",
-    "sha256": "f2b7106d44cf7ba71dd31d1cf3de23649b05742712101841c039073da73b892c",
+    "version": "1.5",
+    "product": "FM-1_9615",
+    "sha256": "43d9df3a9c5519ccfb1e82b20382d1e2c4c744efecf602a56196e928a2b9661d",
     "size": 612291,
-    "pkg": "fw/helios-1.4.fwsc",
-    "release": "https://github.com/starmojo/Helios/releases/tag/v1.4",
+    "pkg": "fw/helios-1.5.fwsc",
+    "release": "https://github.com/starmojo/Helios/releases/tag/v1.5",
     "kind": "synth"
    },
    "license": "GPL-3.0",
@@ -59669,37 +60612,37 @@
    "fork_of": "zvenson/dinghy",
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-24T08:42:54Z",
+   "pushed": "2026-12-24T22:08:32Z",
    "branch": "main",
-   "head": "64173a9d252e74277f67373a89e016970640a0e5",
+   "head": "3d5d13aed288b1a172366f51ba80c89d1e7f4664",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v1.4",
-     "name": "helios-1.4-smk37.fwsc",
-     "url": "https://github.com/starmojo/Helios/releases/download/v1.4/helios-1.4-smk37.fwsc",
+     "tag": "v1.5",
+     "name": "helios-1.5-smk37.fwsc",
+     "url": "https://github.com/starmojo/Helios/releases/download/v1.5/helios-1.5-smk37.fwsc",
      "size": 651327,
      "prerelease": false,
-     "published": "2026-12-24T08:46:58Z"
+     "published": "2026-12-24T22:13:45Z"
     },
     {
-     "tag": "v1.4",
-     "name": "helios-1.4.fwsc",
-     "url": "https://github.com/starmojo/Helios/releases/download/v1.4/helios-1.4.fwsc",
+     "tag": "v1.5",
+     "name": "helios-1.5.fwsc",
+     "url": "https://github.com/starmojo/Helios/releases/download/v1.5/helios-1.5.fwsc",
      "size": 612291,
      "prerelease": false,
-     "published": "2026-12-24T08:46:58Z"
+     "published": "2026-12-24T22:13:45Z"
     },
     {
-     "tag": "v1.4",
-     "name": "helios-1.4-smk37-elite.fwsc",
-     "url": "https://github.com/starmojo/Helios/releases/download/v1.4/helios-1.4-smk37-elite.fwsc",
+     "tag": "v1.5",
+     "name": "helios-1.5-smk37-elite.fwsc",
+     "url": "https://github.com/starmojo/Helios/releases/download/v1.5/helios-1.5-smk37-elite.fwsc",
      "size": 651327,
      "prerelease": false,
-     "published": "2026-12-24T08:46:58Z"
+     "published": "2026-12-24T22:13:45Z"
     }
    ],
    "tree_fwsc": [],
@@ -59800,7 +60743,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 7,
+   "stars": 8,
    "pushed": "2026-12-24T08:11:10Z",
    "branch": "main",
    "head": "75a1a324a1fdf889804168adba60833fda6cec87",
@@ -59919,9 +60862,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T19:37:17Z",
+   "pushed": "2026-12-24T19:32:24Z",
    "branch": "main",
-   "head": "c871b00032d5f8eabd55817c3f1b87a33754157e",
+   "head": "dd0a0f53828a6f8bd735c17bc74f75ee9524ca68",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -60593,6 +61536,54 @@
    "needs_ci_build": false,
    "buildable": true,
    "path": "firmwares/substatica/Felucca-TTS",
+   "status": "ok"
+  },
+  {
+   "id": "substatica__flurry-fm1",
+   "repo": "substatica/flurry-fm1",
+   "url": "https://github.com/substatica/flurry-fm1",
+   "description": "A generative snowfall music box for the M-VAVE FM-1 (fm1-base app, GPL-3.0)",
+   "sources": [
+    "hub"
+   ],
+   "hub": {
+    "id": "flurry",
+    "name": "FLURRY",
+    "version": "1.0",
+    "product": "FM-1_225010000",
+    "sha256": "4814d1ceb015993adbc554e4712b3f95eb7dcc3d01bca24bc4dc27e4d031579d",
+    "size": 616895,
+    "pkg": "fw/flurry-1.0.fwsc",
+    "release": "https://github.com/substatica/flurry-fm1/releases/tag/v1.0",
+    "kind": "other"
+   },
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 1,
+   "pushed": "2026-12-24T15:16:34Z",
+   "branch": "main",
+   "head": "45e45897bdf8b3e8e5bad64626a758363df52f10",
+   "has_submodules": false,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.0",
+     "name": "flurry-1.0.fwsc",
+     "url": "https://github.com/substatica/flurry-fm1/releases/download/v1.0/flurry-1.0.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T13:56:54Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/substatica/flurry-fm1",
    "status": "ok"
   },
   {
@@ -61538,9 +62529,9 @@
    "fork_of": null,
    "archived": false,
    "stars": 1,
-   "pushed": "2026-12-12T07:40:32Z",
+   "pushed": "2026-12-24T17:24:55Z",
    "branch": "main",
-   "head": "0dba7fa59e52a9d4ac1df0ce14baeac0262c8adf",
+   "head": "b9a289435172b0a69604946315d7e3723da54bed",
    "has_submodules": true,
    "auto_recipe": "none",
    "recipe": "none",
@@ -61793,7 +62784,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 39,
+   "stars": 41,
    "pushed": "2026-12-17T05:36:26Z",
    "branch": "main",
    "head": "1e587ef49d42a73771b4e9a1191af6a54410e592",
@@ -63857,12 +64848,12 @@
    "hub": {
     "id": "sidj",
     "name": "SiDJ",
-    "version": "1.6.1",
-    "product": "FM-1_64010601",
-    "sha256": "913fc8e5c3a1b2e7d6fc9bd6e30387d62d4e03de380601d50866894cc618bf0b",
-    "size": 609991,
-    "pkg": "fw/sidj-1.6.1.fwsc",
-    "release": "https://github.com/thomasj/fm1-sidj/releases/tag/v1.6.1",
+    "version": "1.7.0",
+    "product": "FM-1_64010700",
+    "sha256": "bf9fb24963a2b8a0cd25a632e2f2c41a48cba1edecdf5656013e919d85fadf78",
+    "size": 610116,
+    "pkg": "fw/sidj-1.7.0.fwsc",
+    "release": "https://github.com/thomasj/fm1-sidj/releases/tag/v1.7.0",
     "kind": "other"
    },
    "license": "GPL-3.0",
@@ -63870,14 +64861,22 @@
    "fork_of": null,
    "archived": false,
    "stars": 5,
-   "pushed": "2026-12-19T00:11:20Z",
+   "pushed": "2026-12-24T21:09:55Z",
    "branch": "main",
-   "head": "95d1fb661991894e30be35954347e7c95c33f235",
+   "head": "6a4b4e26b6eed032565ff8edcc6d35a4f623f3fc",
    "has_submodules": true,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
+    {
+     "tag": "v1.7.0",
+     "name": "sidj-1.7.0.fwsc",
+     "url": "https://github.com/thomasj/fm1-sidj/releases/download/v1.7.0/sidj-1.7.0.fwsc",
+     "size": 610116,
+     "prerelease": false,
+     "published": "2026-12-24T21:09:49Z"
+    },
     {
      "tag": "v1.6.1",
      "name": "sidj-1.6.1.fwsc",
@@ -63893,14 +64892,6 @@
      "size": 609991,
      "prerelease": false,
      "published": "2026-12-17T21:28:48Z"
-    },
-    {
-     "tag": "v1.5.1",
-     "name": "sidj-1.5.1.fwsc",
-     "url": "https://github.com/thomasj/fm1-sidj/releases/download/v1.5.1/sidj-1.5.1.fwsc",
-     "size": 609970,
-     "prerelease": false,
-     "published": "2026-11-07T08:40:16Z"
     }
    ],
    "tree_fwsc": [],
@@ -63908,6 +64899,44 @@
    "needs_ci_build": false,
    "buildable": true,
    "path": "firmwares/thomasj/fm1-sidj",
+   "status": "ok"
+  },
+  {
+   "id": "THRPYTHRPY__sprout-fm1",
+   "repo": "THRPYTHRPY/sprout-fm1",
+   "url": "https://github.com/THRPYTHRPY/sprout-fm1",
+   "description": "Sprout for M-VAVE FM-1 • four-voice synthesizer, 139 EDM and hip-hop sounds, visual modulation and Phase Plant preset conversion",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "GPL-3.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-24T19:43:20Z",
+   "branch": "main",
+   "head": "3053766cf2ad9fdc57a10c28545bde9aa814af4b",
+   "has_submodules": false,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v0.2.1-alpha",
+     "name": "sprout-0.2.1-alpha.fwsc",
+     "url": "https://github.com/THRPYTHRPY/sprout-fm1/releases/download/v0.2.1-alpha/sprout-0.2.1-alpha.fwsc",
+     "size": 610131,
+     "prerelease": true,
+     "published": "2026-12-24T19:44:46Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/THRPYTHRPY/sprout-fm1",
    "status": "ok"
   },
   {
@@ -64461,6 +65490,62 @@
    "needs_ci_build": true,
    "buildable": true,
    "path": "firmwares/TomPtherapy/moogi",
+   "status": "ok"
+  },
+  {
+   "id": "TomWebster__fm1-wonder",
+   "repo": "TomWebster/fm1-wonder",
+   "url": "https://github.com/TomWebster/fm1-wonder",
+   "description": "WONDER: seven Christmas carols and their stained-glass windows, for the M-VAVE FM-1",
+   "sources": [
+    "hub"
+   ],
+   "hub": {
+    "id": "wonder",
+    "name": "WONDER",
+    "version": "1.1",
+    "product": "FM-1_1225010100",
+    "sha256": "9b91f1bff4cf06af11db31c15f7a35c4194515d22f2985b00cf0583931b1103c",
+    "size": 616895,
+    "pkg": "fw/wonder-1.1.fwsc",
+    "release": "https://github.com/TomWebster/fm1-wonder/releases/tag/v1.1",
+    "kind": "synth"
+   },
+   "license": "MPL-2.0",
+   "redistributable": true,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-24T20:40:50Z",
+   "branch": "main",
+   "head": "b2df1c1174d96c2d611c0cd129cfa73b6e0374fa",
+   "has_submodules": true,
+   "auto_recipe": "build-sh",
+   "recipe": "build-sh",
+   "prepare": null,
+   "upstream_releases": [
+    {
+     "tag": "v1.1",
+     "name": "wonder-1.1.fwsc",
+     "url": "https://github.com/TomWebster/fm1-wonder/releases/download/v1.1/wonder-1.1.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T20:15:26Z"
+    },
+    {
+     "tag": "v1.0",
+     "name": "wonder-1.0.fwsc",
+     "url": "https://github.com/TomWebster/fm1-wonder/releases/download/v1.0/wonder-1.0.fwsc",
+     "size": 616895,
+     "prerelease": false,
+     "published": "2026-12-24T19:54:27Z"
+    }
+   ],
+   "tree_fwsc": [],
+   "has_build": true,
+   "needs_ci_build": false,
+   "buildable": true,
+   "path": "firmwares/TomWebster/fm1-wonder",
    "status": "ok"
   },
   {
@@ -65065,7 +66150,7 @@
    "fork_of": "joshbartlettband-web/felucca-rainbow",
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T23:20:51Z",
+   "pushed": "2026-12-24T19:18:06Z",
    "branch": "main",
    "head": "1c7328455a09d7876e04fd5ab098e2ebb44b4b73",
    "has_submodules": true,
@@ -65665,7 +66750,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 14,
+   "stars": 15,
    "pushed": "2026-10-22T14:44:17Z",
    "branch": "main",
    "head": "5dce8fadd3aa86cf47a3290289ee1c10b7c102e4",
@@ -66732,7 +67817,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 0,
-   "pushed": "2026-12-23T22:46:24Z",
+   "pushed": "2026-12-25T00:24:02Z",
    "branch": "main",
    "head": "2efa2e2e2d95e638e13abee525fac98c1a7743d7",
    "has_submodules": false,
@@ -66754,6 +67839,35 @@
    "needs_ci_build": false,
    "buildable": false,
    "path": "firmwares/voxmnemonic/CUdGEL",
+   "status": "ok"
+  },
+  {
+   "id": "voxmnemonic__iklwa-fm1",
+   "repo": "voxmnemonic/iklwa-fm1",
+   "url": "https://github.com/voxmnemonic/iklwa-fm1",
+   "description": "IKLwA: a dark three-track synth for the M-VAVE FM-1, with a feedback reverb you can play",
+   "sources": [
+    "search"
+   ],
+   "hub": null,
+   "license": "NOASSERTION",
+   "redistributable": false,
+   "fork_of": null,
+   "archived": false,
+   "stars": 0,
+   "pushed": "2026-12-25T07:35:42Z",
+   "branch": "main",
+   "head": "84f8fa2238d989e0ad5a7601301c10324cd73c08",
+   "has_submodules": false,
+   "auto_recipe": "none",
+   "recipe": "none",
+   "prepare": null,
+   "upstream_releases": [],
+   "tree_fwsc": [],
+   "has_build": false,
+   "needs_ci_build": false,
+   "buildable": false,
+   "path": "firmwares/voxmnemonic/iklwa-fm1",
    "status": "ok"
   },
   {
@@ -66870,7 +67984,7 @@
    "fork_of": null,
    "archived": false,
    "stars": 46,
-   "pushed": "2026-12-24T10:23:19Z",
+   "pushed": "2026-12-25T10:32:32Z",
    "branch": "main",
    "head": "209c1f7fc9e443b0552cf80447cb45c07b2c65a7",
    "has_submodules": true,
@@ -67126,10 +68240,10 @@
    "redistributable": false,
    "fork_of": null,
    "archived": false,
-   "stars": 9,
-   "pushed": "2026-12-24T05:11:46Z",
+   "stars": 10,
+   "pushed": "2026-12-25T02:07:13Z",
    "branch": "main",
-   "head": "cb10445eba7ffa694c9a23124334147fc63ff2ff",
+   "head": "4617105e4434925f11145d32d95cdf1e30abd8fc",
    "has_submodules": false,
    "auto_recipe": "none",
    "recipe": "none",
@@ -68900,12 +70014,12 @@
    "hub": {
     "id": "rock1",
     "name": "ROCK-1",
-    "version": "0.9.1",
+    "version": "0.9.6",
     "product": "FM-1_821",
-    "sha256": "604e2fa43b29d4f4709ce006d867a1e0b8e0fb888c2ca7c5a0a677ab6b2e4272",
+    "sha256": "05408627ef923c133b3bfda4088579d20ec7d6aee3b0e8a0267131eef1d1c59f",
     "size": 610732,
-    "pkg": "fw/rock1-0.9.1.fwsc",
-    "release": "https://github.com/youlsaion/ROCK-1/releases/tag/v0.9.1",
+    "pkg": "fw/rock1-0.9.6.fwsc",
+    "release": "https://github.com/youlsaion/ROCK-1/releases/tag/v0.9.6",
     "kind": "groove"
    },
    "license": "GPL-3.0",
@@ -68913,37 +70027,37 @@
    "fork_of": null,
    "archived": false,
    "stars": 2,
-   "pushed": "2026-12-24T03:46:54Z",
+   "pushed": "2026-12-25T05:18:11Z",
    "branch": "main",
-   "head": "ff1f1b249ad6159e4c3ae1772110972cd708d3ce",
+   "head": "bed656b55d37a39381bd7fb25b946b03f5c060d2",
    "has_submodules": false,
    "auto_recipe": "felucca",
    "recipe": "felucca",
    "prepare": null,
    "upstream_releases": [
     {
-     "tag": "v0.9.1",
-     "name": "ROCK-1-0.9.1.fwsc",
-     "url": "https://github.com/youlsaion/ROCK-1/releases/download/v0.9.1/ROCK-1-0.9.1.fwsc",
+     "tag": "v0.9.6",
+     "name": "ROCK-1-0.9.6.fwsc",
+     "url": "https://github.com/youlsaion/ROCK-1/releases/download/v0.9.6/ROCK-1-0.9.6.fwsc",
      "size": 610732,
      "prerelease": false,
-     "published": "2026-12-23T12:05:14Z"
+     "published": "2026-12-25T05:18:12Z"
     },
     {
-     "tag": "v0.9.0",
-     "name": "ROCK-1-0.9.0.fwsc",
-     "url": "https://github.com/youlsaion/ROCK-1/releases/download/v0.9.0/ROCK-1-0.9.0.fwsc",
+     "tag": "v0.9.5",
+     "name": "ROCK-1-0.9.5.fwsc",
+     "url": "https://github.com/youlsaion/ROCK-1/releases/download/v0.9.5/ROCK-1-0.9.5.fwsc",
      "size": 610732,
      "prerelease": false,
-     "published": "2026-12-22T12:31:26Z"
+     "published": "2026-12-25T02:57:20Z"
     },
     {
-     "tag": "v0.8.0",
-     "name": "ROCK-1-0.8.0.fwsc",
-     "url": "https://github.com/youlsaion/ROCK-1/releases/download/v0.8.0/ROCK-1-0.8.0.fwsc",
+     "tag": "v0.9.4",
+     "name": "ROCK-1-0.9.4.fwsc",
+     "url": "https://github.com/youlsaion/ROCK-1/releases/download/v0.9.4/ROCK-1-0.9.4.fwsc",
      "size": 610732,
      "prerelease": false,
-     "published": "2026-12-21T20:58:50Z"
+     "published": "2026-12-25T02:04:02Z"
     }
    ],
    "tree_fwsc": [],
@@ -69040,37 +70154,6 @@
    "needs_ci_build": false,
    "buildable": true,
    "path": "firmwares/yurazhlobin/sloop-fm1",
-   "status": "ok"
-  },
-  {
-   "id": "zakariachowdhury__flowstate-fm1",
-   "repo": "zakariachowdhury/flowstate-fm1",
-   "url": "https://github.com/zakariachowdhury/flowstate-fm1",
-   "description": "Flowstate is an open-source FM-1 firmware that lets anyone make great-sounding music instantly with smart keys, musical guardrails, and four intuitive performance controls.",
-   "sources": [
-    "search-fork"
-   ],
-   "hub": null,
-   "license": "GPL-3.0",
-   "redistributable": true,
-   "fork_of": "isod89/sloop-fm1",
-   "archived": false,
-   "stars": 1,
-   "pushed": "2026-10-05T23:17:16Z",
-   "branch": "main",
-   "head": "39625601f0308e744d930d2e773100632166c4c9",
-   "has_submodules": false,
-   "auto_recipe": "felucca",
-   "recipe": "felucca",
-   "prepare": null,
-   "upstream_releases": [],
-   "tree_fwsc": [
-    "docs/firmware/sloop-2.1.fwsc"
-   ],
-   "has_build": true,
-   "needs_ci_build": false,
-   "buildable": true,
-   "path": "firmwares/zakariachowdhury/flowstate-fm1",
    "status": "ok"
   },
   {
@@ -69784,7 +70867,7 @@
    "redistributable": true,
    "fork_of": null,
    "archived": false,
-   "stars": 85,
+   "stars": 86,
    "pushed": "2026-12-13T01:40:37Z",
    "branch": "main",
    "head": "230af04fdd4b14d275f154dc1bf30ed9d0bed1b3",
@@ -70075,6 +71158,7 @@
   "quixotic7/fm1vst",
   "sabliran/sloop-web-emu",
   "simonjohansson/fm1-emulator",
+  "smememe/fm1-macropad-patch",
   "spinkham/felucca-try",
   "thingsapart/fm1-studio"
  ],
@@ -70097,6 +71181,7 @@
   "Wesleyx88/mvave-fm1-ophn",
   "abcdaniel/fm1-custom-fw",
   "atomoutput/jiant-fm1-guide",
+  "benja0496-cmd/fm-1-control",
   "bhavpreet/fm1-ios",
   "chrisdiana/fm1-flip",
   "criapix/fm1droid",
