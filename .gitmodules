@@ -3,6 +3,11 @@
 	url = https://github.com/1andesc/fm1-firmware-downloader.git
 	branch = main
 	shallow = true
+[submodule "firmwares/2benten3/stampf"]
+	path = firmwares/2benten3/stampf
+	url = https://github.com/2benten3/stampf.git
+	branch = main
+	shallow = true
 [submodule "firmwares/2Elemental/Felucca"]
 	path = firmwares/2Elemental/Felucca
 	url = https://github.com/2Elemental/Felucca.git
@@ -71,6 +76,11 @@
 [submodule "firmwares/aceyprime/zen-1"]
 	path = firmwares/aceyprime/zen-1
 	url = https://github.com/aceyprime/zen-1.git
+	branch = main
+	shallow = true
+[submodule "firmwares/Actionstudio-mono/Iciclefm"]
+	path = firmwares/Actionstudio-mono/Iciclefm
+	url = https://github.com/Actionstudio-mono/Iciclefm.git
 	branch = main
 	shallow = true
 [submodule "firmwares/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware"]
@@ -318,6 +328,11 @@
 	url = https://github.com/AndrewGG88/S1Vave.git
 	branch = master
 	shallow = true
+[submodule "firmwares/andrewrasta/argo_fm1"]
+	path = firmwares/andrewrasta/argo_fm1
+	url = https://github.com/andrewrasta/argo_fm1.git
+	branch = main
+	shallow = true
 [submodule "firmwares/andrewrasta/clipper-fm1"]
 	path = firmwares/andrewrasta/clipper-fm1
 	url = https://github.com/andrewrasta/clipper-fm1.git
@@ -327,6 +342,11 @@
 	path = firmwares/andrewrasta/dxsloop
 	url = https://github.com/andrewrasta/dxsloop.git
 	branch = smk37
+	shallow = true
+[submodule "firmwares/andrewrasta/fm1-ctl"]
+	path = firmwares/andrewrasta/fm1-ctl
+	url = https://github.com/andrewrasta/fm1-ctl.git
+	branch = main
 	shallow = true
 [submodule "firmwares/andrewrasta/fm1-fimba"]
 	path = firmwares/andrewrasta/fm1-fimba
@@ -347,6 +367,16 @@
 	path = firmwares/andrewrasta/fm1-min1
 	url = https://github.com/andrewrasta/fm1-min1.git
 	branch = smk37
+	shallow = true
+[submodule "firmwares/andrewrasta/fm1-monk"]
+	path = firmwares/andrewrasta/fm1-monk
+	url = https://github.com/andrewrasta/fm1-monk.git
+	branch = main
+	shallow = true
+[submodule "firmwares/andrewrasta/FM1-MOVE"]
+	path = firmwares/andrewrasta/FM1-MOVE
+	url = https://github.com/andrewrasta/FM1-MOVE.git
+	branch = main
 	shallow = true
 [submodule "firmwares/andrewrasta/fm1-tribe"]
 	path = firmwares/andrewrasta/fm1-tribe
@@ -488,6 +518,11 @@
 	url = https://github.com/Arkazzae/snowfall.git
 	branch = main
 	shallow = true
+[submodule "firmwares/arocchi/fm1-evi"]
+	path = firmwares/arocchi/fm1-evi
+	url = https://github.com/arocchi/fm1-evi.git
+	branch = main
+	shallow = true
 [submodule "firmwares/aroslavsoroka1-dot/fm1-loom"]
 	path = firmwares/aroslavsoroka1-dot/fm1-loom
 	url = https://github.com/aroslavsoroka1-dot/fm1-loom.git
@@ -507,6 +542,16 @@
 	path = firmwares/arxdukalis/roland
 	url = https://github.com/arxdukalis/roland.git
 	branch = ccr-6e70ba7d-sinu2i
+	shallow = true
+[submodule "firmwares/ascorbin/om-2"]
+	path = firmwares/ascorbin/om-2
+	url = https://github.com/ascorbin/om-2.git
+	branch = main
+	shallow = true
+[submodule "firmwares/ascorbin/the-theremin-files-fm1"]
+	path = firmwares/ascorbin/the-theremin-files-fm1
+	url = https://github.com/ascorbin/the-theremin-files-fm1.git
+	branch = main
 	shallow = true
 [submodule "firmwares/ASH-AUDIO-LAB/Ash-Synth-Lab-FM1-ASL"]
 	path = firmwares/ASH-AUDIO-LAB/Ash-Synth-Lab-FM1-ASL
@@ -546,11 +591,6 @@
 [submodule "firmwares/Auberg1ne/Felucca"]
 	path = firmwares/Auberg1ne/Felucca
 	url = https://github.com/Auberg1ne/Felucca.git
-	branch = main
-	shallow = true
-[submodule "firmwares/AudrenThibault/fm1-trax-D-PADKEY"]
-	path = firmwares/AudrenThibault/fm1-trax-D-PADKEY
-	url = https://github.com/AudrenThibault/fm1-trax-D-PADKEY.git
 	branch = main
 	shallow = true
 [submodule "firmwares/AudrenThibault/OPLBend-Tracker"]
@@ -761,6 +801,21 @@
 [submodule "firmwares/bey-jp/fm1-felucca-pi"]
 	path = firmwares/bey-jp/fm1-felucca-pi
 	url = https://github.com/bey-jp/fm1-felucca-pi.git
+	branch = main
+	shallow = true
+[submodule "firmwares/beyondpresets/all-ears-fm1"]
+	path = firmwares/beyondpresets/all-ears-fm1
+	url = https://github.com/beyondpresets/all-ears-fm1.git
+	branch = main
+	shallow = true
+[submodule "firmwares/beyondpresets/burnt-toast-fm1"]
+	path = firmwares/beyondpresets/burnt-toast-fm1
+	url = https://github.com/beyondpresets/burnt-toast-fm1.git
+	branch = main
+	shallow = true
+[submodule "firmwares/beyondpresets/lost-hours-fm1"]
+	path = firmwares/beyondpresets/lost-hours-fm1
+	url = https://github.com/beyondpresets/lost-hours-fm1.git
 	branch = main
 	shallow = true
 [submodule "firmwares/Bigblue709/sloop-fm1-jk"]
@@ -983,6 +1038,11 @@
 	url = https://github.com/bryanf2311/orbit.git
 	branch = main
 	shallow = true
+[submodule "firmwares/budzah/jalsa"]
+	path = firmwares/budzah/jalsa
+	url = https://github.com/budzah/jalsa.git
+	branch = main
+	shallow = true
 [submodule "firmwares/bunglesociety/modular-compagnon-fm1"]
 	path = firmwares/bunglesociety/modular-compagnon-fm1
 	url = https://github.com/bunglesociety/modular-compagnon-fm1.git
@@ -1071,7 +1131,7 @@
 [submodule "firmwares/carloabh/pibot-fm1"]
 	path = firmwares/carloabh/pibot-fm1
 	url = https://github.com/carloabh/pibot-fm1.git
-	branch = main
+	branch = pibot
 	shallow = true
 [submodule "firmwares/carloslpf/estela"]
 	path = firmwares/carloslpf/estela
@@ -1486,11 +1546,6 @@
 [submodule "firmwares/dani-the-alien/MTvave-32"]
 	path = firmwares/dani-the-alien/MTvave-32
 	url = https://github.com/dani-the-alien/MTvave-32.git
-	branch = main
-	shallow = true
-[submodule "firmwares/daniel-mueller/cursed-chalice"]
-	path = firmwares/daniel-mueller/cursed-chalice
-	url = https://github.com/daniel-mueller/cursed-chalice.git
 	branch = main
 	shallow = true
 [submodule "firmwares/DanielB2810/rmi74-fm1"]
@@ -2123,6 +2178,11 @@
 	url = https://github.com/Electro-Dig/function-acid-fw.git
 	branch = main
 	shallow = true
+[submodule "firmwares/Element83-Music/fm1-dj3000"]
+	path = firmwares/Element83-Music/fm1-dj3000
+	url = https://github.com/Element83-Music/fm1-dj3000.git
+	branch = main
+	shallow = true
 [submodule "firmwares/ELENICK97/TeenTaal-FM1"]
 	path = firmwares/ELENICK97/TeenTaal-FM1
 	url = https://github.com/ELENICK97/TeenTaal-FM1.git
@@ -2156,6 +2216,11 @@
 [submodule "firmwares/EmEmArBee/fm1-DUBVNL"]
 	path = firmwares/EmEmArBee/fm1-DUBVNL
 	url = https://github.com/EmEmArBee/fm1-DUBVNL.git
+	branch = main
+	shallow = true
+[submodule "firmwares/EmEmArBee/UniPorno"]
+	path = firmwares/EmEmArBee/UniPorno
+	url = https://github.com/EmEmArBee/UniPorno.git
 	branch = main
 	shallow = true
 [submodule "firmwares/emilystgeist/fiendbox"]
@@ -2468,6 +2533,11 @@
 	url = https://github.com/Flierelier/hexagon78-fm1-boc.git
 	branch = main
 	shallow = true
+[submodule "firmwares/float-ritual-stack/techno-firmware"]
+	path = firmwares/float-ritual-stack/techno-firmware
+	url = https://github.com/float-ritual-stack/techno-firmware.git
+	branch = main
+	shallow = true
 [submodule "firmwares/fm1-dev/wiki"]
 	path = firmwares/fm1-dev/wiki
 	url = https://github.com/fm1-dev/wiki.git
@@ -2521,6 +2591,21 @@
 [submodule "firmwares/fredster90001/skiff-Learners"]
 	path = firmwares/fredster90001/skiff-Learners
 	url = https://github.com/fredster90001/skiff-Learners.git
+	branch = main
+	shallow = true
+[submodule "firmwares/fresh10160-png/apm5"]
+	path = firmwares/fresh10160-png/apm5
+	url = https://github.com/fresh10160-png/apm5.git
+	branch = main
+	shallow = true
+[submodule "firmwares/fresh10160-png/next-8"]
+	path = firmwares/fresh10160-png/next-8
+	url = https://github.com/fresh10160-png/next-8.git
+	branch = main
+	shallow = true
+[submodule "firmwares/fresh10160-png/triode"]
+	path = firmwares/fresh10160-png/triode
+	url = https://github.com/fresh10160-png/triode.git
 	branch = main
 	shallow = true
 [submodule "firmwares/fresh10160-png/wave8"]
@@ -2828,14 +2913,34 @@
 	url = https://github.com/guilhermeprimata/moondub.git
 	branch = main
 	shallow = true
+[submodule "firmwares/guilhermeprimata/moonhouse"]
+	path = firmwares/guilhermeprimata/moonhouse
+	url = https://github.com/guilhermeprimata/moonhouse.git
+	branch = main
+	shallow = true
 [submodule "firmwares/guilhermeprimata/moonsuite"]
 	path = firmwares/guilhermeprimata/moonsuite
 	url = https://github.com/guilhermeprimata/moonsuite.git
 	branch = main
 	shallow = true
-[submodule "firmwares/guilhermeprimata/moonsuite2"]
-	path = firmwares/guilhermeprimata/moonsuite2
-	url = https://github.com/guilhermeprimata/moonsuite2.git
+[submodule "firmwares/guilhermeprimata/moonsuite10"]
+	path = firmwares/guilhermeprimata/moonsuite10
+	url = https://github.com/guilhermeprimata/moonsuite10.git
+	branch = main
+	shallow = true
+[submodule "firmwares/guilhermeprimata/moontechno"]
+	path = firmwares/guilhermeprimata/moontechno
+	url = https://github.com/guilhermeprimata/moontechno.git
+	branch = main
+	shallow = true
+[submodule "firmwares/guilhermeprimata/moontrap"]
+	path = firmwares/guilhermeprimata/moontrap
+	url = https://github.com/guilhermeprimata/moontrap.git
+	branch = main
+	shallow = true
+[submodule "firmwares/guilhermeprimata/moonwave"]
+	path = firmwares/guilhermeprimata/moonwave
+	url = https://github.com/guilhermeprimata/moonwave.git
 	branch = main
 	shallow = true
 [submodule "firmwares/Guillel51/Quantum-GammaWave"]
@@ -3508,6 +3613,11 @@
 	url = https://github.com/jaydowl2000/Ravel_FM1.git
 	branch = main
 	shallow = true
+[submodule "firmwares/JayMass5800/Novachord"]
+	path = firmwares/JayMass5800/Novachord
+	url = https://github.com/JayMass5800/Novachord.git
+	branch = main
+	shallow = true
 [submodule "firmwares/jazzfolderPARLA/VintageS"]
 	path = firmwares/jazzfolderPARLA/VintageS
 	url = https://github.com/jazzfolderPARLA/VintageS.git
@@ -3531,11 +3641,6 @@
 [submodule "firmwares/JB-Interactive/Felucca-Meow"]
 	path = firmwares/JB-Interactive/Felucca-Meow
 	url = https://github.com/JB-Interactive/Felucca-Meow.git
-	branch = main
-	shallow = true
-[submodule "firmwares/jbarrychristian/fm1_open_AKDM"]
-	path = firmwares/jbarrychristian/fm1_open_AKDM
-	url = https://github.com/jbarrychristian/fm1_open_AKDM.git
 	branch = main
 	shallow = true
 [submodule "firmwares/jbpaudio-rgb/Felucca-test"]
@@ -3713,6 +3818,11 @@
 	url = https://github.com/johncnapoles/Felucca.git
 	branch = main
 	shallow = true
+[submodule "firmwares/johnmillsspecial/twelve-cards-fm1"]
+	path = firmwares/johnmillsspecial/twelve-cards-fm1
+	url = https://github.com/johnmillsspecial/twelve-cards-fm1.git
+	branch = main
+	shallow = true
 [submodule "firmwares/johnnyboss/MapMyMidi"]
 	path = firmwares/johnnyboss/MapMyMidi
 	url = https://github.com/johnnyboss/MapMyMidi.git
@@ -3878,6 +3988,11 @@
 	url = https://github.com/jujuwashere99/fm1-dj.git
 	branch = main
 	shallow = true
+[submodule "firmwares/julesdg6/ace-fm1"]
+	path = firmwares/julesdg6/ace-fm1
+	url = https://github.com/julesdg6/ace-fm1.git
+	branch = master
+	shallow = true
 [submodule "firmwares/JulesMarecaille/mrc-synth"]
 	path = firmwares/JulesMarecaille/mrc-synth
 	url = https://github.com/JulesMarecaille/mrc-synth.git
@@ -3916,6 +4031,11 @@
 [submodule "firmwares/Kaikani/klp-music-bank"]
 	path = firmwares/Kaikani/klp-music-bank
 	url = https://github.com/Kaikani/klp-music-bank.git
+	branch = main
+	shallow = true
+[submodule "firmwares/Kaiofprates/garoa-fm1-firmeware"]
+	path = firmwares/Kaiofprates/garoa-fm1-firmeware
+	url = https://github.com/Kaiofprates/garoa-fm1-firmeware.git
 	branch = main
 	shallow = true
 [submodule "firmwares/kallanreed/fm1-loom"]
@@ -4042,6 +4162,11 @@
 	path = firmwares/KHAVld/ARTIHIVE
 	url = https://github.com/KHAVld/ARTIHIVE.git
 	branch = ARTIHIVE
+	shallow = true
+[submodule "firmwares/KickAndSnare/radio-to-drone-cn"]
+	path = firmwares/KickAndSnare/radio-to-drone-cn
+	url = https://github.com/KickAndSnare/radio-to-drone-cn.git
+	branch = main
 	shallow = true
 [submodule "firmwares/kidbee85-beep/AMB-1-Evolved"]
 	path = firmwares/kidbee85-beep/AMB-1-Evolved
@@ -4783,6 +4908,11 @@
 	url = https://github.com/mentalcells/ambwave.git
 	branch = ambient-prototype
 	shallow = true
+[submodule "firmwares/merlin1974-ui/Reel-6"]
+	path = firmwares/merlin1974-ui/Reel-6
+	url = https://github.com/merlin1974-ui/Reel-6.git
+	branch = main
+	shallow = true
 [submodule "firmwares/merthsoft/sloop-fm1"]
 	path = firmwares/merthsoft/sloop-fm1
 	url = https://github.com/merthsoft/sloop-fm1.git
@@ -4856,6 +4986,11 @@
 [submodule "firmwares/MikeTsak/Evanders-Music-Box--FM-1-LARP-firmware"]
 	path = firmwares/MikeTsak/Evanders-Music-Box--FM-1-LARP-firmware
 	url = https://github.com/MikeTsak/Evanders-Music-Box--FM-1-LARP-firmware.git
+	branch = main
+	shallow = true
+[submodule "firmwares/MilesRomney/MValveSolstice"]
+	path = firmwares/MilesRomney/MValveSolstice
+	url = https://github.com/MilesRomney/MValveSolstice.git
 	branch = main
 	shallow = true
 [submodule "firmwares/millette/Felucca"]
@@ -5103,6 +5238,11 @@
 	url = https://github.com/nasonliu/cardputer-fm1-flasher.git
 	branch = main
 	shallow = true
+[submodule "firmwares/nathanturczan/fm1-ensemble"]
+	path = firmwares/nathanturczan/fm1-ensemble
+	url = https://github.com/nathanturczan/fm1-ensemble.git
+	branch = main
+	shallow = true
 [submodule "firmwares/ngregorich/fm1-loom"]
 	path = firmwares/ngregorich/fm1-loom
 	url = https://github.com/ngregorich/fm1-loom.git
@@ -5238,6 +5378,11 @@
 	url = https://github.com/nzimas/tonitor.git
 	branch = main
 	shallow = true
+[submodule "firmwares/obakechang/OBAKE-SLOOP"]
+	path = firmwares/obakechang/OBAKE-SLOOP
+	url = https://github.com/obakechang/OBAKE-SLOOP.git
+	branch = main
+	shallow = true
 [submodule "firmwares/obbymaul-mp3/3IS"]
 	path = firmwares/obbymaul-mp3/3IS
 	url = https://github.com/obbymaul-mp3/3IS.git
@@ -5293,6 +5438,11 @@
 	url = https://github.com/olegmedv/sid-omni.git
 	branch = main
 	shallow = true
+[submodule "firmwares/oliverstej-ux/kmen-fm1"]
+	path = firmwares/oliverstej-ux/kmen-fm1
+	url = https://github.com/oliverstej-ux/kmen-fm1.git
+	branch = main
+	shallow = true
 [submodule "firmwares/OllandTippin/OBERXOX"]
 	path = firmwares/OllandTippin/OBERXOX
 	url = https://github.com/OllandTippin/OBERXOX.git
@@ -5341,16 +5491,6 @@
 [submodule "firmwares/orianbsilva/obssynth-fm1"]
 	path = firmwares/orianbsilva/obssynth-fm1
 	url = https://github.com/orianbsilva/obssynth-fm1.git
-	branch = main
-	shallow = true
-[submodule "firmwares/orion-musica/3310_FM-1"]
-	path = firmwares/orion-musica/3310_FM-1
-	url = https://github.com/orion-musica/3310_FM-1.git
-	branch = main
-	shallow = true
-[submodule "firmwares/orion-musica/Echo-Ludwig-FM-1"]
-	path = firmwares/orion-musica/Echo-Ludwig-FM-1
-	url = https://github.com/orion-musica/Echo-Ludwig-FM-1.git
 	branch = main
 	shallow = true
 [submodule "firmwares/osaebo/felucca-drone"]
@@ -5973,6 +6113,11 @@
 	url = https://github.com/RealTalkCompany/ta1wan.git
 	branch = main
 	shallow = true
+[submodule "firmwares/refotografia/fm1-firmware"]
+	path = firmwares/refotografia/fm1-firmware
+	url = https://github.com/refotografia/fm1-firmware.git
+	branch = main
+	shallow = true
 [submodule "firmwares/ReiterSeba/REI01"]
 	path = firmwares/ReiterSeba/REI01
 	url = https://github.com/ReiterSeba/REI01.git
@@ -6402,6 +6547,11 @@
 	path = firmwares/seclorum/mutantcloud.seclorum
 	url = https://github.com/seclorum/mutantcloud.seclorum.git
 	branch = main
+	shallow = true
+[submodule "firmwares/sedoy26/morphogen"]
+	path = firmwares/sedoy26/morphogen
+	url = https://github.com/sedoy26/morphogen.git
+	branch = master
 	shallow = true
 [submodule "firmwares/selenologist/Felucca"]
 	path = firmwares/selenologist/Felucca
@@ -7013,6 +7163,11 @@
 	url = https://github.com/tahanimator/hortator_performer.git
 	branch = main
 	shallow = true
+[submodule "firmwares/tamabotmusic/Open-Grand-FM1"]
+	path = firmwares/tamabotmusic/Open-Grand-FM1
+	url = https://github.com/tamabotmusic/Open-Grand-FM1.git
+	branch = main
+	shallow = true
 [submodule "firmwares/tammygucci/valee"]
 	path = firmwares/tammygucci/valee
 	url = https://github.com/tammygucci/valee.git
@@ -7488,6 +7643,11 @@
 	url = https://github.com/Venosta-web/fm1-desk.git
 	branch = main
 	shallow = true
+[submodule "firmwares/vespassassina/gridbeat"]
+	path = firmwares/vespassassina/gridbeat
+	url = https://github.com/vespassassina/gridbeat.git
+	branch = main
+	shallow = true
 [submodule "firmwares/victortoro/Felucca_V1"]
 	path = firmwares/victortoro/Felucca_V1
 	url = https://github.com/victortoro/Felucca_V1.git
@@ -7841,6 +8001,16 @@
 [submodule "firmwares/zambari/x0z-fm1"]
 	path = firmwares/zambari/x0z-fm1
 	url = https://github.com/zambari/x0z-fm1.git
+	branch = main
+	shallow = true
+[submodule "firmwares/zdcthomas/bonsai-markov-fm1"]
+	path = firmwares/zdcthomas/bonsai-markov-fm1
+	url = https://github.com/zdcthomas/bonsai-markov-fm1.git
+	branch = main
+	shallow = true
+[submodule "firmwares/zdcthomas/mahi-mahi-fm1"]
+	path = firmwares/zdcthomas/mahi-mahi-fm1
+	url = https://github.com/zdcthomas/mahi-mahi-fm1.git
 	branch = main
 	shallow = true
 [submodule "firmwares/Zedehzedeh/AmperBeats"]
