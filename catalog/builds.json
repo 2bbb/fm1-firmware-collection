@@ -584,7 +584,7 @@
   "commit": "0800696229eaa76f51a8344a29a9671c1aced7ae",
   "status": "success",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981",
   "assets": [
    "Saintpid__Wild-0800696.fwsc"
   ]
@@ -594,21 +594,21 @@
   "commit": "3ef9119408bf8e294449b22ff1fa12b53d61bfd7",
   "status": "failure",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981"
  },
  "Santein__fm1-farter": {
   "repo": "Santein/fm1-farter",
   "commit": "a117e9faa43670866795da26b43f7a1f5cfae0c8",
   "status": "failure",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981"
  },
  "Santein__fm1-robotique": {
   "repo": "Santein/fm1-robotique",
   "commit": "b0a872b2822418e2c1e60edf578391b8b8923ed6",
   "status": "failure",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981"
  },
  "SpMakris__kriechstrom-alt": {
   "repo": "SpMakris/kriechstrom-alt",
@@ -663,7 +663,7 @@
   "commit": "07fc2339d3897479fe938d4e10d2c4d7540fbcf7",
   "status": "failure",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981"
  },
  "TomPtherapy__moogi": {
   "repo": "TomPtherapy/moogi",
@@ -1756,7 +1756,7 @@
   "commit": "acb06736a61f3fc9a5f3da8c174022831fc1470c",
   "status": "failure",
   "recipe": "make",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491"
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981"
  },
  "erikdevos__glitchbox": {
   "repo": "erikdevos/glitchbox",
@@ -2007,7 +2007,7 @@
   "commit": "91d6544310d3f8edeaf6a6d901092abf938ce637",
   "status": "success",
   "recipe": "felucca",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981",
   "assets": [
    "hatboysam__willware-91d6544.fwsc"
   ]
@@ -2303,7 +2303,7 @@
   "commit": "299092f45d3eeeac7a33ca19d38656a390464724",
   "status": "success",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981",
   "assets": [
    "kaseonemusic__breatheFM-299092f.fwsc"
   ]
@@ -3163,7 +3163,7 @@
   "commit": "08668111368019ffb5acb010233267f058e77835",
   "status": "success",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981",
   "assets": [
    "tutelws__PO-77-0866811.fwsc"
   ]
@@ -3257,7 +3257,7 @@
   "commit": "89b9eca7e4dab1c20ca41b44528d28b152e74160",
   "status": "success",
   "recipe": "build-sh",
-  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51772653491",
+  "run": "https://github.com/2bbb/fm1-firmware-collection/actions/runs/51932918981",
   "assets": [
    "xavierboisnon__fm1-midi-89b9eca.fwsc"
   ]
